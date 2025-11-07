@@ -1,0 +1,137 @@
+{
+  "eventos_tecnologicos": [
+    {
+      "id_evento": 1,
+      "nombre_evento": "Tech Summit Chile",
+      "detalles": {
+        "tipo": "Conferencia",
+        "lugar": {
+          "avenida": "Av. Innovación",
+          "numero_salon": 1234,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "inscripciones": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_evento": 2,
+      "nombre_evento": "AI Expo",
+      "detalles": {
+        "tipo": "Feria Tecnológica",
+        "lugar": {
+          "avenida": "Av. Inteligencia Artificial",
+          "numero_salon": 5678,
+          "ciudad": "San Francisco",
+          "pais": {
+            "nombre_pais": "Estados Unidos"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "inscripciones": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_evento": 3,
+      "nombre_evento": "Cybersecurity World",
+      "detalles": {
+        "tipo": "Congreso",
+        "lugar": {
+          "avenida": "Av. Seguridad",
+          "numero_salon": 910,
+          "ciudad": "Londres",
+          "pais": {
+            "nombre_pais": "Reino Unido"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "inscripciones": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_evento": 4,
+      "nombre_evento": "Web Dev Conference",
+      "detalles": {
+        "tipo": "Seminario",
+        "lugar": {
+          "avenida": "Av. Desarrollo Web",
+          "numero_salon": 1357,
+          "ciudad": "Berlin",
+          "pais": {
+            "nombre_pais": "Alemania"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "inscripciones": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_evento": 5,
+      "nombre_evento": "Cloud Computing Forum",
+      "detalles": {
+        "tipo": "Foro",
+        "lugar": {
+          "avenida": "Av. Nube",
+          "numero_salon": 2468,
+          "ciudad": "Madrid",
+          "pais": {
+            "nombre_pais": "España"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "inscripciones": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_evento": 6,
+      "nombre_evento": "IoT Congress",
+      "detalles": {
+        "tipo": "Congreso",
+        "lugar": {
+          "avenida": "Av. Conectividad",
+          "numero_salon": 3210,
+          "ciudad": "Tokyo",
+          "pais": {
+            "nombre_pais": "Japón"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "inscripciones": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_evento": 7,
+      "nombre_evento": "Data Science Summit",
+      "detalles": {
+        "tipo": "Cumbre",
+        "lugar": {
+          "avenida": "Av. Big Data",
+          "numero_salon": 6543,
+          "ciudad": "Toronto",
+          "pais": {
+            "nombre_pais": "Canadá"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "inscripciones": "800 777 999"
+        }
+      }
+    }
+  ]
+}

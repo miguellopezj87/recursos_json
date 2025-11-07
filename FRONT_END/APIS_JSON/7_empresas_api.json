@@ -1,0 +1,137 @@
+{
+  "empresas_mineria": [
+    {
+      "id_empresa": 1,
+      "nombre_empresa": "Codelco",
+      "detalles": {
+        "sector": "Minería Estatal",
+        "planta": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_planta": 1234,
+          "ciudad": "Calama",
+          "region": {
+            "nombre_region": "Antofagasta"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 111 2222",
+          "atencion_tecnica": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_empresa": 2,
+      "nombre_empresa": "Minera Escondida",
+      "detalles": {
+        "sector": "Minería Privada",
+        "planta": {
+          "avenida": "Av. Apoquindo",
+          "numero_planta": 5678,
+          "ciudad": "Taltal",
+          "region": {
+            "nombre_region": "Antofagasta"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 222 3333",
+          "atencion_tecnica": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_empresa": 3,
+      "nombre_empresa": "Minera Los Pelambres",
+      "detalles": {
+        "sector": "Minería Privada",
+        "planta": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_planta": 910,
+          "ciudad": "Salamanca",
+          "region": {
+            "nombre_region": "Coquimbo"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 333 4444",
+          "atencion_tecnica": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_empresa": 4,
+      "nombre_empresa": "Minera Collahuasi",
+      "detalles": {
+        "sector": "Minería Privada",
+        "planta": {
+          "avenida": "Av. Central",
+          "numero_planta": 1357,
+          "ciudad": "Iquique",
+          "region": {
+            "nombre_region": "Tarapacá"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 444 5555",
+          "atencion_tecnica": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_empresa": 5,
+      "nombre_empresa": "Minera Centinela",
+      "detalles": {
+        "sector": "Minería Privada",
+        "planta": {
+          "avenida": "Av. Vitacura",
+          "numero_planta": 2468,
+          "ciudad": "Sierra Gorda",
+          "region": {
+            "nombre_region": "Antofagasta"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 555 6666",
+          "atencion_tecnica": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_empresa": 6,
+      "nombre_empresa": "Minera El Abra",
+      "detalles": {
+        "sector": "Minería Privada",
+        "planta": {
+          "avenida": "Av. El Bosque",
+          "numero_planta": 3210,
+          "ciudad": "Copiapó",
+          "region": {
+            "nombre_region": "Atacama"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 666 7777",
+          "atencion_tecnica": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_empresa": 7,
+      "nombre_empresa": "Minera Spence",
+      "detalles": {
+        "sector": "Minería Privada",
+        "planta": {
+          "avenida": "Av. Los Libertadores",
+          "numero_planta": 6543,
+          "ciudad": "Mejillones",
+          "region": {
+            "nombre_region": "Antofagasta"
+          }
+        },
+        "contactos": {
+          "atencion_comercial": "600 777 8888",
+          "atencion_tecnica": "800 777 999"
+        }
+      }
+    }
+  ]
+}

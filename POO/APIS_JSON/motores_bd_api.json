@@ -1,0 +1,144 @@
+{
+    "listado_bases_datos": [
+        {
+            "id": 1,
+            "nombre": "MySQL",
+            "detalles": {
+                "tipo": "Relacional",
+                "descripcion": "Sistema de gestión de bases de datos de código abierto muy popular.",
+                "ventajas": [
+                    "Alta velocidad de procesamiento",
+                    "Fácil de usar",
+                    "Amplio soporte de la comunidad"
+                ],
+                "usos": [
+                    "Aplicaciones web",
+                    "Sistemas de gestión de contenido (CMS)",
+                    "E-commerce"
+                ],
+                "creador": "Michael Monty Widenius",
+                "anio_creacion": 1995
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "PostgreSQL",
+            "detalles": {
+                "tipo": "Relacional",
+                "descripcion": "Sistema de gestión de bases de datos objeto-relacional con características avanzadas.",
+                "ventajas": [
+                    "Soporte para JSON y tipos de datos personalizados",
+                    "Extensibilidad",
+                    "Transacciones ACID"
+                ],
+                "usos": [
+                    "Aplicaciones empresariales",
+                    "Análisis de datos",
+                    "Desarrollo de software"
+                ],
+                "creador": "Michael Stonebraker",
+                "anio_creacion": 1986
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "MongoDB",
+            "detalles": {
+                "tipo": "No relacional",
+                "descripcion": "Base de datos orientada a documentos que almacena datos en formato BSON.",
+                "ventajas": [
+                    "Escalabilidad horizontal",
+                    "Alto rendimiento",
+                    "Flexible en la estructura de datos"
+                ],
+                "usos": [
+                    "Aplicaciones móviles",
+                    "Big Data",
+                    "Sistemas en tiempo real"
+                ],
+                "creador": "Dwight Merriman, Eliot Horowitz, Kevin P. Ryan",
+                "anio_creacion": 2009
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "SQLite",
+            "detalles": {
+                "tipo": "Relacional",
+                "descripcion": "Base de datos liviana que se integra directamente en aplicaciones.",
+                "ventajas": [
+                    "Sin configuración requerida",
+                    "Ideal para aplicaciones móviles",
+                    "Portátil y fácil de implementar"
+                ],
+                "usos": [
+                    "Aplicaciones móviles",
+                    "Prototipos",
+                    "Sistemas embebidos"
+                ],
+                "creador": "D. Richard Hipp",
+                "anio_creacion": 2000
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Cassandra",
+            "detalles": {
+                "tipo": "No relacional",
+                "descripcion": "Base de datos distribuida y escalable, diseñada para manejar grandes cantidades de datos.",
+                "ventajas": [
+                    "Alta disponibilidad",
+                    "Sin punto único de fallo",
+                    "Escalabilidad horizontal"
+                ],
+                "usos": [
+                    "Sistemas de recomendación",
+                    "Análisis de datos en tiempo real",
+                    "Aplicaciones de mensajería"
+                ],
+                "creador": "Avinash Lakshman, Prashant Malik",
+                "anio_creacion": 2008
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "MariaDB",
+            "detalles": {
+                "tipo": "Relacional",
+                "descripcion": "Fork de MySQL, que se centra en la comunidad y en mejoras de rendimiento.",
+                "ventajas": [
+                    "Compatible con MySQL",
+                    "Rendimiento mejorado",
+                    "Soporte para motores de almacenamiento adicionales"
+                ],
+                "usos": [
+                    "Aplicaciones web",
+                    "Sistemas de gestión de contenido",
+                    "E-commerce"
+                ],
+                "creador": "Michael Monty Widenius",
+                "anio_creacion": 2009
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Redis",
+            "detalles": {
+                "tipo": "No relacional",
+                "descripcion": "Base de datos en memoria, key-value, muy rápida y flexible.",
+                "ventajas": [
+                    "Alto rendimiento",
+                    "Soporte para estructuras de datos complejas",
+                    "Escalabilidad"
+                ],
+                "usos": [
+                    "Caché de datos",
+                    "Gestión de sesiones",
+                    "Colas de mensajes"
+                ],
+                "creador": "Salvatore Sanfilippo",
+                "anio_creacion": 2009
+            }
+        }
+    ]
+}

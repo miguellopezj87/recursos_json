@@ -1,0 +1,137 @@
+{
+  "mercados_artesanales": [
+    {
+      "id_mercado": 1,
+      "nombre_mercado": "Pueblito Los Dominicos",
+      "detalles": {
+        "especialidad": "Artesanía Chilena",
+        "ubicacion": {
+          "avenida": "Av. Apoquindo",
+          "numero_local": 1234,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "administracion": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_mercado": 2,
+      "nombre_mercado": "Feria de Mataderos",
+      "detalles": {
+        "especialidad": "Folclore y Tradición",
+        "ubicacion": {
+          "avenida": "Av. Lisandro de la Torre",
+          "numero_local": 5678,
+          "ciudad": "Buenos Aires",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "administracion": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_mercado": 3,
+      "nombre_mercado": "Mercado Ver-o-Peso",
+      "detalles": {
+        "especialidad": "Artesanía Amazónica",
+        "ubicacion": {
+          "avenida": "Av. Castilhos França",
+          "numero_local": 910,
+          "ciudad": "Belém",
+          "pais": {
+            "nombre_pais": "Brasil"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "administracion": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_mercado": 4,
+      "nombre_mercado": "Mercado de Artesanías de Coyoacán",
+      "detalles": {
+        "especialidad": "Artesanía Mexicana",
+        "ubicacion": {
+          "avenida": "Av. Miguel Ángel de Quevedo",
+          "numero_local": 1357,
+          "ciudad": "Ciudad de México",
+          "pais": {
+            "nombre_pais": "México"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "administracion": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_mercado": 5,
+      "nombre_mercado": "Plaza de los Artesanos",
+      "detalles": {
+        "especialidad": "Tejidos y Cerámica",
+        "ubicacion": {
+          "avenida": "Av. Jiménez",
+          "numero_local": 2468,
+          "ciudad": "Bogotá",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "administracion": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_mercado": 6,
+      "nombre_mercado": "Mercado de Artesanos de Cusco",
+      "detalles": {
+        "especialidad": "Textiles Andinos",
+        "ubicacion": {
+          "avenida": "Av. Sol",
+          "numero_local": 3210,
+          "ciudad": "Cusco",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "administracion": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_mercado": 7,
+      "nombre_mercado": "Mercado Artesanal Otavalo",
+      "detalles": {
+        "especialidad": "Artesanía Indígena",
+        "ubicacion": {
+          "avenida": "Av. Bolívar",
+          "numero_local": 6543,
+          "ciudad": "Otavalo",
+          "pais": {
+            "nombre_pais": "Ecuador"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "administracion": "800 777 999"
+        }
+      }
+    }
+  ]
+}

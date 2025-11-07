@@ -1,0 +1,137 @@
+{
+  "cursos_idiomas": [
+    {
+      "id_curso": 1,
+      "nombre_curso": "Inglés Intermedio",
+      "detalles": {
+        "modalidad": "Presencial",
+        "instituto": {
+          "avenida": "Av. Language Center",
+          "numero_sede": 1234,
+          "ciudad": "Lima",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "inscripciones": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_curso": 2,
+      "nombre_curso": "Francés Básico",
+      "detalles": {
+        "modalidad": "Online",
+        "instituto": {
+          "avenida": "Av. Francophonie",
+          "numero_sede": 5678,
+          "ciudad": "Buenos Aires",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "inscripciones": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_curso": 3,
+      "nombre_curso": "Alemán Avanzado",
+      "detalles": {
+        "modalidad": "Presencial",
+        "instituto": {
+          "avenida": "Av. Goethe",
+          "numero_sede": 910,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "inscripciones": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_curso": 4,
+      "nombre_curso": "Italiano Conversacional",
+      "detalles": {
+        "modalidad": "Online",
+        "instituto": {
+          "avenida": "Av. Dante",
+          "numero_sede": 1357,
+          "ciudad": "Roma",
+          "pais": {
+            "nombre_pais": "Italia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "inscripciones": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_curso": 5,
+      "nombre_curso": "Portugués Inicial",
+      "detalles": {
+        "modalidad": "Presencial",
+        "instituto": {
+          "avenida": "Av. Brasil",
+          "numero_sede": 2468,
+          "ciudad": "Lisboa",
+          "pais": {
+            "nombre_pais": "Portugal"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "inscripciones": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_curso": 6,
+      "nombre_curso": "Chino Mandarín Básico",
+      "detalles": {
+        "modalidad": "Presencial",
+        "instituto": {
+          "avenida": "Av. Confucio",
+          "numero_sede": 3210,
+          "ciudad": "Beijing",
+          "pais": {
+            "nombre_pais": "China"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "inscripciones": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_curso": 7,
+      "nombre_curso": "Japonés Intermedio",
+      "detalles": {
+        "modalidad": "Online",
+        "instituto": {
+          "avenida": "Av. Nippon",
+          "numero_sede": 6543,
+          "ciudad": "Tokyo",
+          "pais": {
+            "nombre_pais": "Japón"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "inscripciones": "800 777 999"
+        }
+      }
+    }
+  ]
+}

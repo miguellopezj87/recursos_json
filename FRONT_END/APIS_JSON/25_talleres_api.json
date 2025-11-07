@@ -1,0 +1,137 @@
+{
+  "talleres_habilidades_profesionales": [
+    {
+      "id_taller": 1,
+      "nombre_taller": "Comunicación Efectiva",
+      "detalles": {
+        "modalidad": "Presencial",
+        "organizador": {
+          "avenida": "Av. Liderazgo",
+          "numero_sede": 1234,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "inscripciones": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_taller": 2,
+      "nombre_taller": "Gestión del Tiempo",
+      "detalles": {
+        "modalidad": "Online",
+        "organizador": {
+          "avenida": "Av. Productividad",
+          "numero_sede": 5678,
+          "ciudad": "Buenos Aires",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "inscripciones": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_taller": 3,
+      "nombre_taller": "Trabajo en Equipo",
+      "detalles": {
+        "modalidad": "Presencial",
+        "organizador": {
+          "avenida": "Av. Cooperación",
+          "numero_sede": 910,
+          "ciudad": "São Paulo",
+          "pais": {
+            "nombre_pais": "Brasil"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "inscripciones": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_taller": 4,
+      "nombre_taller": "Resolución de Conflictos",
+      "detalles": {
+        "modalidad": "Online",
+        "organizador": {
+          "avenida": "Av. Armonía",
+          "numero_sede": 1357,
+          "ciudad": "Ciudad de México",
+          "pais": {
+            "nombre_pais": "México"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "inscripciones": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_taller": 5,
+      "nombre_taller": "Liderazgo Estratégico",
+      "detalles": {
+        "modalidad": "Presencial",
+        "organizador": {
+          "avenida": "Av. Innovación",
+          "numero_sede": 2468,
+          "ciudad": "Madrid",
+          "pais": {
+            "nombre_pais": "España"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "inscripciones": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_taller": 6,
+      "nombre_taller": "Negociación Efectiva",
+      "detalles": {
+        "modalidad": "Online",
+        "organizador": {
+          "avenida": "Av. Acuerdos",
+          "numero_sede": 3210,
+          "ciudad": "Lima",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "inscripciones": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_taller": 7,
+      "nombre_taller": "Pensamiento Crítico",
+      "detalles": {
+        "modalidad": "Presencial",
+        "organizador": {
+          "avenida": "Av. Reflexión",
+          "numero_sede": 6543,
+          "ciudad": "Bogotá",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "inscripciones": "800 777 999"
+        }
+      }
+    }
+  ]
+}

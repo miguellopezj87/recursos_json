@@ -1,0 +1,137 @@
+{
+  "listado_afps": [
+    {
+      "id": 1,
+      "nombre": "AFP Capital",
+      "detalles": {
+        "valor_cuota": 1000,
+        "direccion": {
+          "calle": "Av. Libertador Bernardo O'Higgins",
+          "numero": 1234,
+          "ciudad": "Valparaíso",
+          "region": {
+            "nombre": "Región de Valparaíso"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 123 4567",
+          "atencion_cliente": "800 123 456"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "nombre": "AFP Provida",
+      "detalles": {
+        "valor_cuota": 1200,
+        "direccion": {
+          "calle": "Av. Apoquindo",
+          "numero": 5678,
+          "ciudad": "Concepción",
+          "region": {
+            "nombre": "Región del Biobío"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 234 5678",
+          "atencion_cliente": "800 234 567"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "nombre": "AFP Habitat",
+      "detalles": {
+        "valor_cuota": 1100,
+        "direccion": {
+          "calle": "Av. Andrés Bello",
+          "numero": 910,
+          "ciudad": "La Serena",
+          "region": {
+            "nombre": "Región de Coquimbo"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 345 6789",
+          "atencion_cliente": "800 345 678"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "nombre": "AFP Modelo",
+      "detalles": {
+        "valor_cuota": 1150,
+        "direccion": {
+          "calle": "Av. Vitacura",
+          "numero": 1357,
+          "ciudad": "Puerto Montt",
+          "region": {
+            "nombre": "Región de Los Lagos"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 456 7890",
+          "atencion_cliente": "800 456 789"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "nombre": "AFP Cuprum",
+      "detalles": {
+        "valor_cuota": 1250,
+        "direccion": {
+          "calle": "Av. Santa María",
+          "numero": 4567,
+          "ciudad": "Antofagasta",
+          "region": {
+            "nombre": "Región de Antofagasta"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 567 8901",
+          "atencion_cliente": "800 567 890"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "nombre": "AFP Plan Vital",
+      "detalles": {
+        "valor_cuota": 1300,
+        "direccion": {
+          "calle": "Av. El Bosque",
+          "numero": 2345,
+          "ciudad": "Temuco",
+          "region": {
+            "nombre": "Región de La Araucanía"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 678 9012",
+          "atencion_cliente": "800 678 901"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "nombre": "AFP Uno",
+      "detalles": {
+        "valor_cuota": 1400,
+        "direccion": {
+          "calle": "Av. Pajaritos",
+          "numero": 123,
+          "ciudad": "Iquique",
+          "region": {
+            "nombre": "Región de Tarapacá"
+          }
+        },
+        "telefono": {
+          "sucursal": "600 789 0123",
+          "atencion_cliente": "800 789 012"
+        }
+      }
+    }
+  ]
+}

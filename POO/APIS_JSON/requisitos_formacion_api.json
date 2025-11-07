@@ -1,0 +1,137 @@
+{
+    "listado_requisitos_formacion": [
+        {
+            "id": 1,
+            "titulo": "Vendedor/a de Tienda",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título de educación media o equivalente",
+                    "Experiencia previa en ventas",
+                    "Habilidades de comunicación"
+                ],
+                "descripcion": "Atender a clientes y promover productos en la tienda.",
+                "formacion_adicional": [
+                    "Capacitación en atención al cliente",
+                    "Conocimiento de productos"
+                ]
+            }
+        },
+        {
+            "id": 2,
+            "titulo": "Asistente de Marketing",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título en Marketing, Publicidad o afines",
+                    "Manejo de herramientas de diseño gráfico",
+                    "Creatividad y proactividad"
+                ],
+                "descripcion": "Colaborar en el desarrollo de campañas de marketing.",
+                "formacion_adicional": [
+                    "Curso de análisis de mercado",
+                    "Capacitación en redes sociales"
+                ]
+            }
+        },
+        {
+            "id": 3,
+            "titulo": "Gerente de Ventas",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título en Administración de Empresas o afines",
+                    "Mínimo 5 años de experiencia en ventas",
+                    "Habilidades de liderazgo"
+                ],
+                "descripcion": "Dirigir el equipo de ventas y establecer estrategias comerciales.",
+                "formacion_adicional": [
+                    "Certificación en liderazgo",
+                    "Capacitación en técnicas de negociación"
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "titulo": "Analista de Compras",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título en Administración o Comercio Exterior",
+                    "Experiencia en gestión de proveedores",
+                    "Conocimientos de logística"
+                ],
+                "descripcion": "Gestionar compras y relaciones con proveedores.",
+                "formacion_adicional": [
+                    "Curso de gestión de inventarios",
+                    "Capacitación en negociación con proveedores"
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "titulo": "Ejecutivo/a de Atención al Cliente",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título de educación media o superior",
+                    "Experiencia en atención al cliente",
+                    "Habilidades para resolver problemas"
+                ],
+                "descripcion": "Brindar soporte y asistencia a los clientes.",
+                "formacion_adicional": [
+                    "Capacitación en manejo de quejas",
+                    "Curso de técnicas de comunicación"
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "titulo": "Coordinador/a de Ventas Online",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título en Marketing Digital o afines",
+                    "Experiencia en comercio electrónico",
+                    "Conocimientos de SEO y SEM"
+                ],
+                "descripcion": "Gestionar las ventas a través de plataformas digitales.",
+                "formacion_adicional": [
+                    "Curso de marketing digital",
+                    "Capacitación en gestión de redes sociales"
+                ]
+            }
+        },
+        {
+            "id": 7,
+            "titulo": "Supervisor/a de Logística",
+            "detalles": {
+                "tipo": "Puesto Comercial",
+                "empresa": "Comercial XYZ",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título en Logística o Administración de Empresas",
+                    "Experiencia en gestión de logística",
+                    "Habilidades de planificación"
+                ],
+                "descripcion": "Supervisar las operaciones logísticas de la empresa.",
+                "formacion_adicional": [
+                    "Curso de gestión de la cadena de suministro",
+                    "Capacitación en software logístico"
+                ]
+            }
+        }
+    ]
+}

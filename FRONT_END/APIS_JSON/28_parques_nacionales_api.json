@@ -1,0 +1,137 @@
+{
+  "parques_nacionales": [
+    {
+      "id_parque": 1,
+      "nombre_parque": "Parque Nacional Torres del Paine",
+      "detalles": {
+        "ecosistema": "Montaña y Glaciares",
+        "administracion": {
+          "avenida": "Av. Patagonia",
+          "numero_oficina": 1234,
+          "ciudad": "Puerto Natales",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "reservas": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_parque": 2,
+      "nombre_parque": "Parque Nacional Iguazú",
+      "detalles": {
+        "ecosistema": "Selva Subtropical",
+        "administracion": {
+          "avenida": "Av. Cataratas",
+          "numero_oficina": 5678,
+          "ciudad": "Puerto Iguazú",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "reservas": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_parque": 3,
+      "nombre_parque": "Parque Nacional Chapada dos Veadeiros",
+      "detalles": {
+        "ecosistema": "Cerrado",
+        "administracion": {
+          "avenida": "Av. Cerrado",
+          "numero_oficina": 910,
+          "ciudad": "Alto Paraíso",
+          "pais": {
+            "nombre_pais": "Brasil"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "reservas": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_parque": 4,
+      "nombre_parque": "Parque Nacional Cumbres del Ajusco",
+      "detalles": {
+        "ecosistema": "Bosque de Pino-Encino",
+        "administracion": {
+          "avenida": "Av. Ajusco",
+          "numero_oficina": 1357,
+          "ciudad": "Ciudad de México",
+          "pais": {
+            "nombre_pais": "México"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "reservas": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_parque": 5,
+      "nombre_parque": "Parque Nacional Tayrona",
+      "detalles": {
+        "ecosistema": "Selva y Costa",
+        "administracion": {
+          "avenida": "Av. Costera",
+          "numero_oficina": 2468,
+          "ciudad": "Santa Marta",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "reservas": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_parque": 6,
+      "nombre_parque": "Parque Nacional Manu",
+      "detalles": {
+        "ecosistema": "Bosque Húmedo Tropical",
+        "administracion": {
+          "avenida": "Av. Madre de Dios",
+          "numero_oficina": 3210,
+          "ciudad": "Cusco",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "reservas": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_parque": 7,
+      "nombre_parque": "Parque Nacional Yasuní",
+      "detalles": {
+        "ecosistema": "Selva Amazónica",
+        "administracion": {
+          "avenida": "Av. Oriente",
+          "numero_oficina": 6543,
+          "ciudad": "Coca",
+          "pais": {
+            "nombre_pais": "Ecuador"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "reservas": "800 777 999"
+        }
+      }
+    }
+  ]
+}

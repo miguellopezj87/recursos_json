@@ -1,0 +1,137 @@
+{
+  "ofertas_laborales": [
+    {
+      "id_oferta": 1,
+      "nombre_puesto": "Desarrollador Full Stack",
+      "detalles": {
+        "tipo_contrato": "Indefinido",
+        "empresa": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_oficina": 1234,
+          "ciudad": "Valparaíso",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 111 2222",
+          "consultas": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_oferta": 2,
+      "nombre_puesto": "Analista de Datos",
+      "detalles": {
+        "tipo_contrato": "Plazo Fijo",
+        "empresa": {
+          "avenida": "Av. Apoquindo",
+          "numero_oficina": 5678,
+          "ciudad": "Concepción",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 222 3333",
+          "consultas": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_oferta": 3,
+      "nombre_puesto": "Ingeniero DevOps",
+      "detalles": {
+        "tipo_contrato": "Indefinido",
+        "empresa": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_oficina": 910,
+          "ciudad": "Antofagasta",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 333 4444",
+          "consultas": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_oferta": 4,
+      "nombre_puesto": "Diseñador UX/UI",
+      "detalles": {
+        "tipo_contrato": "Freelance",
+        "empresa": {
+          "avenida": "Av. Central",
+          "numero_oficina": 1357,
+          "ciudad": "Temuco",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 444 5555",
+          "consultas": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_oferta": 5,
+      "nombre_puesto": "Jefe de Proyectos TI",
+      "detalles": {
+        "tipo_contrato": "Indefinido",
+        "empresa": {
+          "avenida": "Av. Vitacura",
+          "numero_oficina": 2468,
+          "ciudad": "La Serena",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 555 6666",
+          "consultas": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_oferta": 6,
+      "nombre_puesto": "Administrador de Redes",
+      "detalles": {
+        "tipo_contrato": "Plazo Fijo",
+        "empresa": {
+          "avenida": "Av. El Bosque",
+          "numero_oficina": 3210,
+          "ciudad": "Puerto Montt",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 666 7777",
+          "consultas": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_oferta": 7,
+      "nombre_puesto": "Soporte Técnico",
+      "detalles": {
+        "tipo_contrato": "Freelance",
+        "empresa": {
+          "avenida": "Av. Los Libertadores",
+          "numero_oficina": 6543,
+          "ciudad": "Iquique",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 777 8888",
+          "consultas": "800 777 999"
+        }
+      }
+    }
+  ]
+}

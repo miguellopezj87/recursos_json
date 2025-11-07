@@ -1,0 +1,137 @@
+{
+    "motores_bases_datos": [
+        {
+            "id_motor": 1,
+            "nombre_motor": "MySQL",
+            "detalles": {
+                "tipo_licencia": "Open Source",
+                "proveedor": {
+                    "avenida": "Av. Oracle",
+                    "numero_oficina": 1234,
+                    "ciudad": "Redwood City",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 111 2222",
+                    "ventas": "800 111 333"
+                }
+            }
+        },
+        {
+            "id_motor": 2,
+            "nombre_motor": "PostgreSQL",
+            "detalles": {
+                "tipo_licencia": "Open Source",
+                "proveedor": {
+                    "avenida": "Av. Elephant",
+                    "numero_oficina": 5678,
+                    "ciudad": "San Francisco",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 222 3333",
+                    "ventas": "800 222 444"
+                }
+            }
+        },
+        {
+            "id_motor": 3,
+            "nombre_motor": "SQL Server",
+            "detalles": {
+                "tipo_licencia": "Propietario",
+                "proveedor": {
+                    "avenida": "Av. Microsoft",
+                    "numero_oficina": 910,
+                    "ciudad": "Redmond",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 333 4444",
+                    "ventas": "800 333 555"
+                }
+            }
+        },
+        {
+            "id_motor": 4,
+            "nombre_motor": "Oracle Database",
+            "detalles": {
+                "tipo_licencia": "Propietario",
+                "proveedor": {
+                    "avenida": "Av. Redwood",
+                    "numero_oficina": 1357,
+                    "ciudad": "Redwood City",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 444 5555",
+                    "ventas": "800 444 666"
+                }
+            }
+        },
+        {
+            "id_motor": 5,
+            "nombre_motor": "MongoDB",
+            "detalles": {
+                "tipo_licencia": "Open Source",
+                "proveedor": {
+                    "avenida": "Av. Atlas",
+                    "numero_oficina": 2468,
+                    "ciudad": "New York",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 555 6666",
+                    "ventas": "800 555 777"
+                }
+            }
+        },
+        {
+            "id_motor": 6,
+            "nombre_motor": "MariaDB",
+            "detalles": {
+                "tipo_licencia": "Open Source",
+                "proveedor": {
+                    "avenida": "Av. Monty",
+                    "numero_oficina": 3210,
+                    "ciudad": "Helsinki",
+                    "pais": {
+                        "nombre_pais": "Finlandia"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 666 7777",
+                    "ventas": "800 666 888"
+                }
+            }
+        },
+        {
+            "id_motor": 7,
+            "nombre_motor": "SQLite",
+            "detalles": {
+                "tipo_licencia": "Public Domain",
+                "proveedor": {
+                    "avenida": "Av. SQLite",
+                    "numero_oficina": 6543,
+                    "ciudad": "Bloomington",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 777 8888",
+                    "ventas": "800 777 999"
+                }
+            }
+        }
+    ]
+}

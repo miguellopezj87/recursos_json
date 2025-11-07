@@ -1,0 +1,137 @@
+{
+  "departamentos_empresa": [
+    {
+      "codigo_departamento": 1,
+      "nombre_departamento": "Recursos Humanos",
+      "informacion": {
+        "tipo_area": "Administrativa",
+        "ubicacion": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_oficina": 1234,
+          "ciudad": "Valparaíso",
+          "zona": {
+            "nombre_zona": "Zona Centro"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 111 2222",
+          "soporte": "800 111 333"
+        }
+      }
+    },
+    {
+      "codigo_departamento": 2,
+      "nombre_departamento": "Finanzas",
+      "informacion": {
+        "tipo_area": "Administrativa",
+        "ubicacion": {
+          "avenida": "Av. Apoquindo",
+          "numero_oficina": 5678,
+          "ciudad": "Concepción",
+          "zona": {
+            "nombre_zona": "Zona Centro"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 222 3333",
+          "soporte": "800 222 444"
+        }
+      }
+    },
+    {
+      "codigo_departamento": 3,
+      "nombre_departamento": "Tecnologías de la Información",
+      "informacion": {
+        "tipo_area": "Técnica",
+        "ubicacion": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_oficina": 910,
+          "ciudad": "La Serena",
+          "zona": {
+            "nombre_zona": "Zona Norte"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 333 4444",
+          "soporte": "800 333 555"
+        }
+      }
+    },
+    {
+      "codigo_departamento": 4,
+      "nombre_departamento": "Marketing",
+      "informacion": {
+        "tipo_area": "Comercial",
+        "ubicacion": {
+          "avenida": "Av. Central",
+          "numero_oficina": 1357,
+          "ciudad": "Antofagasta",
+          "zona": {
+            "nombre_zona": "Zona Norte"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 444 5555",
+          "soporte": "800 444 666"
+        }
+      }
+    },
+    {
+      "codigo_departamento": 5,
+      "nombre_departamento": "Operaciones",
+      "informacion": {
+        "tipo_area": "Productiva",
+        "ubicacion": {
+          "avenida": "Av. Vitacura",
+          "numero_oficina": 2468,
+          "ciudad": "Temuco",
+          "zona": {
+            "nombre_zona": "Zona Sur"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 555 6666",
+          "soporte": "800 555 777"
+        }
+      }
+    },
+    {
+      "codigo_departamento": 6,
+      "nombre_departamento": "Logística",
+      "informacion": {
+        "tipo_area": "Productiva",
+        "ubicacion": {
+          "avenida": "Av. El Bosque",
+          "numero_oficina": 3210,
+          "ciudad": "Puerto Montt",
+          "zona": {
+            "nombre_zona": "Zona Sur"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 666 7777",
+          "soporte": "800 666 888"
+        }
+      }
+    },
+    {
+      "codigo_departamento": 7,
+      "nombre_departamento": "Ventas",
+      "informacion": {
+        "tipo_area": "Comercial",
+        "ubicacion": {
+          "avenida": "Av. Los Libertadores",
+          "numero_oficina": 6543,
+          "ciudad": "Iquique",
+          "zona": {
+            "nombre_zona": "Zona Norte"
+          }
+        },
+        "contactos": {
+          "linea_directa": "600 777 8888",
+          "soporte": "800 777 999"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+    "servicios_nube": [
+        {
+            "id_servicio": 1,
+            "nombre_servicio": "Amazon EC2",
+            "detalles": {
+                "categoria": "Infraestructura como Servicio",
+                "proveedor": {
+                    "avenida": "Av. AWS",
+                    "numero_oficina": 1234,
+                    "ciudad": "Seattle",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 111 2222",
+                    "ventas": "800 111 333"
+                }
+            }
+        },
+        {
+            "id_servicio": 2,
+            "nombre_servicio": "Microsoft Azure Functions",
+            "detalles": {
+                "categoria": "Función como Servicio",
+                "proveedor": {
+                    "avenida": "Av. Microsoft",
+                    "numero_oficina": 5678,
+                    "ciudad": "Redmond",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 222 3333",
+                    "ventas": "800 222 444"
+                }
+            }
+        },
+        {
+            "id_servicio": 3,
+            "nombre_servicio": "Google Cloud Storage",
+            "detalles": {
+                "categoria": "Almacenamiento en la nube",
+                "proveedor": {
+                    "avenida": "Av. Googleplex",
+                    "numero_oficina": 910,
+                    "ciudad": "Mountain View",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 333 4444",
+                    "ventas": "800 333 555"
+                }
+            }
+        },
+        {
+            "id_servicio": 4,
+            "nombre_servicio": "Oracle Cloud ERP",
+            "detalles": {
+                "categoria": "Software como Servicio",
+                "proveedor": {
+                    "avenida": "Av. Redwood",
+                    "numero_oficina": 1357,
+                    "ciudad": "Redwood City",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 444 5555",
+                    "ventas": "800 444 666"
+                }
+            }
+        },
+        {
+            "id_servicio": 5,
+            "nombre_servicio": "IBM Cloud",
+            "detalles": {
+                "categoria": "Plataforma como Servicio",
+                "proveedor": {
+                    "avenida": "Av. Madison",
+                    "numero_oficina": 2468,
+                    "ciudad": "New York",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 555 6666",
+                    "ventas": "800 555 777"
+                }
+            }
+        },
+        {
+            "id_servicio": 6,
+            "nombre_servicio": "Alibaba Cloud ECS",
+            "detalles": {
+                "categoria": "Infraestructura como Servicio",
+                "proveedor": {
+                    "avenida": "Av. Alibaba",
+                    "numero_oficina": 3210,
+                    "ciudad": "Hangzhou",
+                    "pais": {
+                        "nombre_pais": "China"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 666 7777",
+                    "ventas": "800 666 888"
+                }
+            }
+        },
+        {
+            "id_servicio": 7,
+            "nombre_servicio": "Salesforce CRM",
+            "detalles": {
+                "categoria": "Software como Servicio",
+                "proveedor": {
+                    "avenida": "Av. Market",
+                    "numero_oficina": 6543,
+                    "ciudad": "San Francisco",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "soporte": "600 777 8888",
+                    "ventas": "800 777 999"
+                }
+            }
+        }
+    ]
+}

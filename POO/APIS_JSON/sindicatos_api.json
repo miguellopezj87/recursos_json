@@ -1,0 +1,116 @@
+{
+    "listado_sindicatos": [
+        {
+            "id": 1,
+            "nombre": "Sindicato de Trabajadores de Codelco",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Libertador Bernardo O'Higgins",
+                    "numero": 1234,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 123 4567",
+                    "atencion_cliente": "800 123 456"
+                },
+                "sector": "Minería"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Sindicato de Trabajadores de Banco Estado",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Central",
+                    "numero": 5678,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 234 5678",
+                    "atencion_cliente": "800 234 567"
+                },
+                "sector": "Bancario"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Sindicato de Trabajadores de Enel",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Vitacura",
+                    "numero": 910,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 345 6789",
+                    "atencion_cliente": "800 345 678"
+                },
+                "sector": "Energía"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Sindicato de Trabajadores de Falabella",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Los Libertadores",
+                    "numero": 1357,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 456 7890",
+                    "atencion_cliente": "800 456 789"
+                },
+                "sector": "Retail"
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Sindicato de Trabajadores de Cencosud",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Santa María",
+                    "numero": 2468,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 567 8901",
+                    "atencion_cliente": "800 567 890"
+                },
+                "sector": "Retail"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Sindicato de Trabajadores de LAN",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. La Concordia",
+                    "numero": 3210,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 678 9012",
+                    "atencion_cliente": "800 678 901"
+                },
+                "sector": "Aéreo"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Sindicato de Trabajadores de Codelco Andina",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Los Andes",
+                    "numero": 6543,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 789 0123",
+                    "atencion_cliente": "800 789 012"
+                },
+                "sector": "Minería"
+            }
+        }
+    ]
+}

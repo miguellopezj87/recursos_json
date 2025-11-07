@@ -1,0 +1,109 @@
+{
+    "listado_capacitaciones": [
+        {
+            "id": 1,
+            "nombre": "Liderazgo Efectivo",
+            "detalles": {
+                "duracion": "40 horas",
+                "modalidad": "Presencial",
+                "descripcion": "Desarrollar habilidades de liderazgo y gestión de equipos.",
+                "objetivos": [
+                    "Mejorar la comunicación",
+                    "Fomentar el trabajo en equipo",
+                    "Desarrollar la toma de decisiones"
+                ],
+                "costo": 200000
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Programación en Python",
+            "detalles": {
+                "duracion": "30 horas",
+                "modalidad": "Online",
+                "descripcion": "Introducción a la programación utilizando Python.",
+                "objetivos": [
+                    "Aprender sintaxis básica",
+                    "Desarrollar pequeños proyectos",
+                    "Fomentar la lógica de programación"
+                ],
+                "costo": 150000
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Gestión del Tiempo",
+            "detalles": {
+                "duracion": "16 horas",
+                "modalidad": "Presencial",
+                "descripcion": "Mejorar la planificación y organización personal y profesional.",
+                "objetivos": [
+                    "Identificar ladrones de tiempo",
+                    "Establecer prioridades",
+                    "Optimizar el uso del tiempo"
+                ],
+                "costo": 80000
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Excel Avanzado",
+            "detalles": {
+                "duracion": "24 horas",
+                "modalidad": "Online",
+                "descripcion": "Capacitación en funciones avanzadas de Excel.",
+                "objetivos": [
+                    "Manejo de tablas dinámicas",
+                    "Análisis de datos",
+                    "Automatización con macros"
+                ],
+                "costo": 120000
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Atención al Cliente",
+            "detalles": {
+                "duracion": "20 horas",
+                "modalidad": "Presencial",
+                "descripcion": "Mejorar las habilidades de atención al cliente.",
+                "objetivos": [
+                    "Desarrollar empatía",
+                    "Resolver conflictos",
+                    "Mejorar la comunicación"
+                ],
+                "costo": 90000
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Técnicas de Venta",
+            "detalles": {
+                "duracion": "32 horas",
+                "modalidad": "Presencial",
+                "descripcion": "Capacitación en técnicas efectivas de venta.",
+                "objetivos": [
+                    "Identificar necesidades del cliente",
+                    "Cerrar ventas efectivamente",
+                    "Construir relaciones a largo plazo"
+                ],
+                "costo": 180000
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Trabajo en Equipo",
+            "detalles": {
+                "duracion": "12 horas",
+                "modalidad": "Online",
+                "descripcion": "Fomentar la colaboración y el trabajo en equipo.",
+                "objetivos": [
+                    "Desarrollar habilidades interpersonales",
+                    "Mejorar la dinámica del grupo",
+                    "Fomentar la creatividad conjunta"
+                ],
+                "costo": 60000
+            }
+        }
+    ]
+}

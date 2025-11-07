@@ -1,0 +1,116 @@
+{
+    "listado_bancos": [
+        {
+            "id": 1,
+            "nombre": "Banco de Chile",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Bernardo O'Higgins",
+                    "numero": 1234,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 123 4567",
+                    "atencion_cliente": "800 123 456"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro"]
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Banco Santander",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Pres. Kennedy",
+                    "numero": 5678,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 234 5678",
+                    "atencion_cliente": "800 234 567"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro", "Cuenta Vista"]
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Banco BCI",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Nueva Providencia",
+                    "numero": 910,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 345 6789",
+                    "atencion_cliente": "800 345 678"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro", "Cuenta RUT"]
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Banco Estado",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Central",
+                    "numero": 1357,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 456 7890",
+                    "atencion_cliente": "800 456 789"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro"]
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Scotiabank",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Vitacura",
+                    "numero": 2468,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 567 8901",
+                    "atencion_cliente": "800 567 890"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro"]
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Banco Itaú",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. El Bosque",
+                    "numero": 3210,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 678 9012",
+                    "atencion_cliente": "800 678 901"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro", "Cuenta en dólares"]
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Banco Falabella",
+            "detalles": {
+                "direccion": {
+                    "calle": "Av. Los Libertadores",
+                    "numero": 6543,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "sucursal": "600 789 0123",
+                    "atencion_cliente": "800 789 012"
+                },
+                "tipo_cuenta": ["Cuenta corriente", "Cuenta de ahorro"]
+            }
+        }
+    ]
+}

@@ -1,0 +1,144 @@
+{
+    "listado_lenguajes": [
+        {
+            "id": 1,
+            "nombre": "JavaScript",
+            "detalles": {
+                "tipo": "Lenguaje de scripting",
+                "descripcion": "Lenguaje fundamental para el desarrollo del frontend web.",
+                "ventajas": [
+                    "Interactividad en el cliente",
+                    "Amplia comunidad y bibliotecas",
+                    "Compatible con todos los navegadores"
+                ],
+                "usos": [
+                    "Desarrollo de aplicaciones web",
+                    "Manipulación del DOM",
+                    "Desarrollo de juegos en línea"
+                ],
+                "creador": "Brendan Eich",
+                "anio_creacion": 1995
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Python",
+            "detalles": {
+                "tipo": "Lenguaje de alto nivel",
+                "descripcion": "Ideal para el backend, fácil de aprender y versátil.",
+                "ventajas": [
+                    "Sintaxis sencilla",
+                    "Gran cantidad de frameworks (Django, Flask)",
+                    "Soporte para análisis de datos"
+                ],
+                "usos": [
+                    "Desarrollo de APIs",
+                    "Automatización de tareas",
+                    "Análisis de datos y machine learning"
+                ],
+                "creador": "Guido van Rossum",
+                "anio_creacion": 1991
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "PHP",
+            "detalles": {
+                "tipo": "Lenguaje de scripting del lado del servidor",
+                "descripcion": "Comúnmente utilizado para el desarrollo de sitios web dinámicos.",
+                "ventajas": [
+                    "Amplio soporte en servidores web",
+                    "Integración fácil con bases de datos",
+                    "Frameworks populares (Laravel, Symfony)"
+                ],
+                "usos": [
+                    "Desarrollo de sistemas de gestión de contenido (CMS)",
+                    "E-commerce",
+                    "Aplicaciones web personalizadas"
+                ],
+                "creador": "Rasmus Lerdorf",
+                "anio_creacion": 1994
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Ruby",
+            "detalles": {
+                "tipo": "Lenguaje de alto nivel",
+                "descripcion": "Conocido por su enfoque en la simplicidad y productividad.",
+                "ventajas": [
+                    "Framework potente (Ruby on Rails)",
+                    "Código limpio y legible",
+                    "Comunidad activa"
+                ],
+                "usos": [
+                    "Desarrollo de aplicaciones web",
+                    "Prototipos rápidos",
+                    "Sistemas de gestión de contenido"
+                ],
+                "creador": "Yukihiro Matsumoto",
+                "anio_creacion": 1995
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Java",
+            "detalles": {
+                "tipo": "Lenguaje de programación orientado a objetos",
+                "descripcion": "Popular en el desarrollo de aplicaciones empresariales y móviles.",
+                "ventajas": [
+                    "Portabilidad (Java Virtual Machine)",
+                    "Gran comunidad y documentación",
+                    "Robustez y escalabilidad"
+                ],
+                "usos": [
+                    "Aplicaciones web grandes",
+                    "Desarrollo de aplicaciones móviles (Android)",
+                    "Sistemas empresariales"
+                ],
+                "creador": "James Gosling",
+                "anio_creacion": 1995
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "TypeScript",
+            "detalles": {
+                "tipo": "Superset de JavaScript",
+                "descripcion": "Mejora la calidad del código de JavaScript mediante tipos estáticos.",
+                "ventajas": [
+                    "Detección temprana de errores",
+                    "Mejor mantenimiento del código",
+                    "Integración con bibliotecas JavaScript"
+                ],
+                "usos": [
+                    "Desarrollo de aplicaciones grandes",
+                    "Frameworks como Angular",
+                    "Mejorar la calidad del código existente"
+                ],
+                "creador": "Anders Hejlsberg",
+                "anio_creacion": 2012
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "C#",
+            "detalles": {
+                "tipo": "Lenguaje de programación orientado a objetos",
+                "descripcion": "Usado en el desarrollo de aplicaciones web a través de .NET.",
+                "ventajas": [
+                    "Potente framework (ASP.NET)",
+                    "Desarrollo ágil con Visual Studio",
+                    "Integración fácil con Windows"
+                ],
+                "usos": [
+                    "Desarrollo de aplicaciones web",
+                    "Servicios web",
+                    "Aplicaciones empresariales"
+                ],
+                "creador": "Anders Hejlsberg",
+                "anio_creacion": 2000
+            }
+        }
+    ]
+}

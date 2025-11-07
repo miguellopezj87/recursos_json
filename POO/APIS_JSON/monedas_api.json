@@ -1,0 +1,151 @@
+{
+    "listado_monedas": [
+        {
+            "id": 1,
+            "nombre": "Dólar estadounidense",
+            "detalles": {
+                "valor_origen": 1,
+                "conversion_peso_chileno": 850,
+                "pais": {
+                    "nombre": "Estados Unidos",
+                    "codigo_iso": "USA",
+                    "continente": "América"
+                },
+                "simbolo": "$",
+                "codigo_iso": "USD",
+                "historico": {
+                    "maximo": 1000,
+                    "minimo": 600,
+                    "fecha_maximo": "2021-12-01",
+                    "fecha_minimo": "2020-03-01"
+                }
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Euro",
+            "detalles": {
+                "valor_origen": 1,
+                "conversion_peso_chileno": 950,
+                "pais": {
+                    "nombre": "Zona Euro",
+                    "codigo_iso": "EUR",
+                    "continente": "Europa"
+                },
+                "simbolo": "€",
+                "codigo_iso": "EUR",
+                "historico": {
+                    "maximo": 1200,
+                    "minimo": 800,
+                    "fecha_maximo": "2022-05-01",
+                    "fecha_minimo": "2020-01-01"
+                }
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Libra esterlina",
+            "detalles": {
+                "valor_origen": 1,
+                "conversion_peso_chileno": 1100,
+                "pais": {
+                    "nombre": "Reino Unido",
+                    "codigo_iso": "GBR",
+                    "continente": "Europa"
+                },
+                "simbolo": "£",
+                "codigo_iso": "GBP",
+                "historico": {
+                    "maximo": 1300,
+                    "minimo": 900,
+                    "fecha_maximo": "2022-11-01",
+                    "fecha_minimo": "2020-02-01"
+                }
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Yen japonés",
+            "detalles": {
+                "valor_origen": 100,
+                "conversion_peso_chileno": 620,
+                "pais": {
+                    "nombre": "Japón",
+                    "codigo_iso": "JPN",
+                    "continente": "Asia"
+                },
+                "simbolo": "¥",
+                "codigo_iso": "JPY",
+                "historico": {
+                    "maximo": 700,
+                    "minimo": 500,
+                    "fecha_maximo": "2021-10-01",
+                    "fecha_minimo": "2020-04-01"
+                }
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Peso argentino",
+            "detalles": {
+                "valor_origen": 1,
+                "conversion_peso_chileno": 3.5,
+                "pais": {
+                    "nombre": "Argentina",
+                    "codigo_iso": "ARG",
+                    "continente": "América"
+                },
+                "simbolo": "$",
+                "codigo_iso": "ARS",
+                "historico": {
+                    "maximo": 5,
+                    "minimo": 2,
+                    "fecha_maximo": "2022-02-01",
+                    "fecha_minimo": "2020-01-01"
+                }
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Franco suizo",
+            "detalles": {
+                "valor_origen": 1,
+                "conversion_peso_chileno": 920,
+                "pais": {
+                    "nombre": "Suiza",
+                    "codigo_iso": "CHE",
+                    "continente": "Europa"
+                },
+                "simbolo": "CHF",
+                "codigo_iso": "CHF",
+                "historico": {
+                    "maximo": 1000,
+                    "minimo": 800,
+                    "fecha_maximo": "2021-05-01",
+                    "fecha_minimo": "2020-02-01"
+                }
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Dólar canadiense",
+            "detalles": {
+                "valor_origen": 1,
+                "conversion_peso_chileno": 700,
+                "pais": {
+                    "nombre": "Canadá",
+                    "codigo_iso": "CAN",
+                    "continente": "América"
+                },
+                "simbolo": "$",
+                "codigo_iso": "CAD",
+                "historico": {
+                    "maximo": 800,
+                    "minimo": 600,
+                    "fecha_maximo": "2022-04-01",
+                    "fecha_minimo": "2020-03-01"
+                }
+            }
+        }
+    ]
+}

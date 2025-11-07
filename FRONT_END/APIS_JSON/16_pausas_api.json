@@ -1,0 +1,137 @@
+{
+  "pausas_activas": [
+    {
+      "id_pausa": 1,
+      "nombre_actividad": "Estiramiento de cuello",
+      "detalles": {
+        "duracion": "5 minutos",
+        "ubicacion": {
+          "avenida": "Av. Salud Laboral",
+          "numero_sala": 1234,
+          "ciudad": "Valparaíso",
+          "edificio": {
+            "nombre_edificio": "Torre Central"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 111 2222",
+          "asistencia": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_pausa": 2,
+      "nombre_actividad": "Rotación de hombros",
+      "detalles": {
+        "duracion": "4 minutos",
+        "ubicacion": {
+          "avenida": "Av. Bienestar",
+          "numero_sala": 5678,
+          "ciudad": "Concepción",
+          "edificio": {
+            "nombre_edificio": "Edificio Norte"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 222 3333",
+          "asistencia": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_pausa": 3,
+      "nombre_actividad": "Flexión de piernas",
+      "detalles": {
+        "duracion": "6 minutos",
+        "ubicacion": {
+          "avenida": "Av. Ergonomía",
+          "numero_sala": 910,
+          "ciudad": "Antofagasta",
+          "edificio": {
+            "nombre_edificio": "Edificio Sur"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 333 4444",
+          "asistencia": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_pausa": 4,
+      "nombre_actividad": "Movilidad articular",
+      "detalles": {
+        "duracion": "7 minutos",
+        "ubicacion": {
+          "avenida": "Av. Actividad Física",
+          "numero_sala": 1357,
+          "ciudad": "Temuco",
+          "edificio": {
+            "nombre_edificio": "Torre Oriente"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 444 5555",
+          "asistencia": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_pausa": 5,
+      "nombre_actividad": "Respiración consciente",
+      "detalles": {
+        "duracion": "3 minutos",
+        "ubicacion": {
+          "avenida": "Av. Relajación",
+          "numero_sala": 2468,
+          "ciudad": "La Serena",
+          "edificio": {
+            "nombre_edificio": "Edificio Central"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 555 6666",
+          "asistencia": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_pausa": 6,
+      "nombre_actividad": "Marcha en el lugar",
+      "detalles": {
+        "duracion": "5 minutos",
+        "ubicacion": {
+          "avenida": "Av. Energía",
+          "numero_sala": 3210,
+          "ciudad": "Puerto Montt",
+          "edificio": {
+            "nombre_edificio": "Torre Salud"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 666 7777",
+          "asistencia": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_pausa": 7,
+      "nombre_actividad": "Estiramiento de espalda",
+      "detalles": {
+        "duracion": "4 minutos",
+        "ubicacion": {
+          "avenida": "Av. Prevención",
+          "numero_sala": 6543,
+          "ciudad": "Iquique",
+          "edificio": {
+            "nombre_edificio": "Edificio Oeste"
+          }
+        },
+        "contactos": {
+          "coordinacion": "600 777 8888",
+          "asistencia": "800 777 999"
+        }
+      }
+    }
+  ]
+}

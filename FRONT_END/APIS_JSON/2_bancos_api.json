@@ -1,0 +1,137 @@
+{
+  "bancos_chile": [
+    {
+      "codigo_banco": 1,
+      "nombre_banco": "Banco de Chile",
+      "informacion": {
+        "tipo_servicio": "Banca Integral",
+        "sucursal": {
+          "avenida": "Av. Bernardo O'Higgins",
+          "numero_sucursal": 1234,
+          "comuna": "Viña del Mar",
+          "zona": {
+            "nombre_zona": "Zona Centro"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 123 4567",
+          "atencion_clientes": "800 123 456"
+        }
+      }
+    },
+    {
+      "codigo_banco": 2,
+      "nombre_banco": "Banco Santander",
+      "informacion": {
+        "tipo_servicio": "Banca Personas",
+        "sucursal": {
+          "avenida": "Av. Pres. Kennedy",
+          "numero_sucursal": 5678,
+          "comuna": "La Serena",
+          "zona": {
+            "nombre_zona": "Zona Norte"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 234 5678",
+          "atencion_clientes": "800 234 567"
+        }
+      }
+    },
+    {
+      "codigo_banco": 3,
+      "nombre_banco": "Banco BCI",
+      "informacion": {
+        "tipo_servicio": "Banca Empresas",
+        "sucursal": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_sucursal": 910,
+          "comuna": "Concepción",
+          "zona": {
+            "nombre_zona": "Zona Sur"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 345 6789",
+          "atencion_clientes": "800 345 678"
+        }
+      }
+    },
+    {
+      "codigo_banco": 4,
+      "nombre_banco": "Banco Estado",
+      "informacion": {
+        "tipo_servicio": "Banca Pública",
+        "sucursal": {
+          "avenida": "Av. Central",
+          "numero_sucursal": 1357,
+          "comuna": "Antofagasta",
+          "zona": {
+            "nombre_zona": "Zona Norte"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 456 7890",
+          "atencion_clientes": "800 456 789"
+        }
+      }
+    },
+    {
+      "codigo_banco": 5,
+      "nombre_banco": "Scotiabank",
+      "informacion": {
+        "tipo_servicio": "Banca Internacional",
+        "sucursal": {
+          "avenida": "Av. Vitacura",
+          "numero_sucursal": 2468,
+          "comuna": "Puerto Montt",
+          "zona": {
+            "nombre_zona": "Zona Austral"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 567 8901",
+          "atencion_clientes": "800 567 890"
+        }
+      }
+    },
+    {
+      "codigo_banco": 6,
+      "nombre_banco": "Banco Itaú",
+      "informacion": {
+        "tipo_servicio": "Banca Empresas",
+        "sucursal": {
+          "avenida": "Av. El Bosque",
+          "numero_sucursal": 3210,
+          "comuna": "Temuco",
+          "zona": {
+            "nombre_zona": "Zona Sur"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 678 9012",
+          "atencion_clientes": "800 678 901"
+        }
+      }
+    },
+    {
+      "codigo_banco": 7,
+      "nombre_banco": "Banco Falabella",
+      "informacion": {
+        "tipo_servicio": "Banca Retail",
+        "sucursal": {
+          "avenida": "Av. Los Libertadores",
+          "numero_sucursal": 6543,
+          "comuna": "Valdivia",
+          "zona": {
+            "nombre_zona": "Zona Sur"
+          }
+        },
+        "telefonos": {
+          "atencion_comercial": "600 789 0123",
+          "atencion_clientes": "800 789 012"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+    "listado_vacaciones": [
+        {
+            "id": 1,
+            "titulo": "Playa del Carmen, México",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Viajes Corporativos",
+                "ubicacion": "Playa del Carmen, Quintana Roo",
+                "requisitos": [
+                    "Reservar con 3 meses de anticipación",
+                    "Vacaciones aprobadas por el supervisor",
+                    "Documentación al día"
+                ],
+                "descripcion": "Disfruta de playas de arena blanca y actividades acuáticas.",
+                "costo_por_persona": 1500000
+            }
+        },
+        {
+            "id": 2,
+            "titulo": "Bariloche, Argentina",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Aventuras Patagónicas",
+                "ubicacion": "Bariloche, Río Negro",
+                "requisitos": [
+                    "Equipo de invierno necesario",
+                    "Reservas realizadas a través de la empresa",
+                    "Capacidad para realizar actividades al aire libre"
+                ],
+                "descripcion": "Escapada a la montaña con esquí y senderismo.",
+                "costo_por_persona": 1200000
+            }
+        },
+        {
+            "id": 3,
+            "titulo": "Rio de Janeiro, Brasil",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Turismo Internacional",
+                "ubicacion": "Rio de Janeiro",
+                "requisitos": [
+                    "Pasaporte válido",
+                    "Vacunas requeridas",
+                    "Aprobación del viaje por parte del departamento de Recursos Humanos"
+                ],
+                "descripcion": "Explora la vibrante cultura y playas de Brasil.",
+                "costo_por_persona": 1800000
+            }
+        },
+        {
+            "id": 4,
+            "titulo": "Valparaíso, Chile",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Exploraciones Locales",
+                "ubicacion": "Valparaíso",
+                "requisitos": [
+                    "Vacaciones aprobadas",
+                    "Grupo mínimo de 4 personas",
+                    "Interés por la cultura y el arte"
+                ],
+                "descripcion": "Conoce la arquitectura y el arte callejero de esta ciudad patrimonial.",
+                "costo_por_persona": 900000
+            }
+        },
+        {
+            "id": 5,
+            "titulo": "Cancún, México",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Vacaciones Paradisíacas",
+                "ubicacion": "Cancún, Quintana Roo",
+                "requisitos": [
+                    "Reservas gestionadas por la empresa",
+                    "Consentimiento de la pareja si aplica",
+                    "Plan de actividades preaprobado"
+                ],
+                "descripcion": "Relájate en resorts de lujo y disfruta del mar Caribe.",
+                "costo_por_persona": 2000000
+            }
+        },
+        {
+            "id": 6,
+            "titulo": "Cusco, Perú",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Viajes Culturales",
+                "ubicacion": "Cusco, Perú",
+                "requisitos": [
+                    "Interés por la historia y la cultura inca",
+                    "Estar en buena forma física para caminatas",
+                    "Documentación en regla"
+                ],
+                "descripcion": "Visita la ciudad imperial y Machu Picchu.",
+                "costo_por_persona": 1600000
+            }
+        },
+        {
+            "id": 7,
+            "titulo": "Punta Cana, República Dominicana",
+            "detalles": {
+                "tipo": "Destino Vacacional",
+                "empresa": "Playa y Sol",
+                "ubicacion": "Punta Cana",
+                "requisitos": [
+                    "Reservas confirmadas",
+                    "Vacaciones autorizadas",
+                    "Llevar equipo de snorkel opcional"
+                ],
+                "descripcion": "Vacaciones de ensueño en playas caribeñas con todo incluido.",
+                "costo_por_persona": 2200000
+            }
+        }
+    ]
+}

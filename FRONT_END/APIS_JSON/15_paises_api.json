@@ -1,0 +1,137 @@
+{
+    "paises": [
+        {
+            "id_pais": 1,
+            "nombre_pais": "Chile",
+            "detalles": {
+                "continente": "América del Sur",
+                "capital": {
+                    "avenida": "Av. Libertador Bernardo O'Higgins",
+                    "numero_sede": 1234,
+                    "ciudad": "Santiago",
+                    "region": {
+                        "nombre_region": "Región Metropolitana"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 111 2222",
+                    "consulado": "800 111 333"
+                }
+            }
+        },
+        {
+            "id_pais": 2,
+            "nombre_pais": "Argentina",
+            "detalles": {
+                "continente": "América del Sur",
+                "capital": {
+                    "avenida": "Av. 9 de Julio",
+                    "numero_sede": 5678,
+                    "ciudad": "Buenos Aires",
+                    "region": {
+                        "nombre_region": "CABA"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 222 3333",
+                    "consulado": "800 222 444"
+                }
+            }
+        },
+        {
+            "id_pais": 3,
+            "nombre_pais": "Estados Unidos",
+            "detalles": {
+                "continente": "América del Norte",
+                "capital": {
+                    "avenida": "Av. Pennsylvania",
+                    "numero_sede": 910,
+                    "ciudad": "Washington",
+                    "region": {
+                        "nombre_region": "Distrito de Columbia"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 333 4444",
+                    "consulado": "800 333 555"
+                }
+            }
+        },
+        {
+            "id_pais": 4,
+            "nombre_pais": "Francia",
+            "detalles": {
+                "continente": "Europa",
+                "capital": {
+                    "avenida": "Av. Champs-Élysées",
+                    "numero_sede": 1357,
+                    "ciudad": "París",
+                    "region": {
+                        "nombre_region": "Isla de Francia"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 444 5555",
+                    "consulado": "800 444 666"
+                }
+            }
+        },
+        {
+            "id_pais": 5,
+            "nombre_pais": "Japón",
+            "detalles": {
+                "continente": "Asia",
+                "capital": {
+                    "avenida": "Av. Chiyoda",
+                    "numero_sede": 2468,
+                    "ciudad": "Tokio",
+                    "region": {
+                        "nombre_region": "Kanto"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 555 6666",
+                    "consulado": "800 555 777"
+                }
+            }
+        },
+        {
+            "id_pais": 6,
+            "nombre_pais": "Alemania",
+            "detalles": {
+                "continente": "Europa",
+                "capital": {
+                    "avenida": "Av. Unter den Linden",
+                    "numero_sede": 3210,
+                    "ciudad": "Berlín",
+                    "region": {
+                        "nombre_region": "Berlín"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 666 7777",
+                    "consulado": "800 666 888"
+                }
+            }
+        },
+        {
+            "id_pais": 7,
+            "nombre_pais": "Australia",
+            "detalles": {
+                "continente": "Oceanía",
+                "capital": {
+                    "avenida": "Av. Commonwealth",
+                    "numero_sede": 6543,
+                    "ciudad": "Canberra",
+                    "region": {
+                        "nombre_region": "Territorio de la Capital Australiana"
+                    }
+                },
+                "contactos": {
+                    "embajada": "600 777 8888",
+                    "consulado": "800 777 999"
+                }
+            }
+        }
+    ]
+}

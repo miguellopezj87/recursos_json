@@ -1,0 +1,137 @@
+{
+  "proyectos_sostenibles": [
+    {
+      "id_proyecto": 1,
+      "nombre_proyecto": "Energía Solar Rural",
+      "detalles": {
+        "categoria": "Energía Renovable",
+        "organizacion": {
+          "avenida": "Av. Energía Verde",
+          "numero_oficina": 1234,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "coordinacion": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_proyecto": 2,
+      "nombre_proyecto": "Reciclaje Comunitario",
+      "detalles": {
+        "categoria": "Residuos Sólidos",
+        "organizacion": {
+          "avenida": "Av. Medio Ambiente",
+          "numero_oficina": 5678,
+          "ciudad": "Barcelona",
+          "pais": {
+            "nombre_pais": "España"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "coordinacion": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_proyecto": 3,
+      "nombre_proyecto": "Reforestación Urbana",
+      "detalles": {
+        "categoria": "Forestal",
+        "organizacion": {
+          "avenida": "Av. Verde",
+          "numero_oficina": 910,
+          "ciudad": "Bogotá",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "coordinacion": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_proyecto": 4,
+      "nombre_proyecto": "Movilidad Eléctrica",
+      "detalles": {
+        "categoria": "Transporte Sustentable",
+        "organizacion": {
+          "avenida": "Av. Electromovilidad",
+          "numero_oficina": 1357,
+          "ciudad": "Múnich",
+          "pais": {
+            "nombre_pais": "Alemania"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "coordinacion": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_proyecto": 5,
+      "nombre_proyecto": "Huertos Escolares",
+      "detalles": {
+        "categoria": "Agricultura Urbana",
+        "organizacion": {
+          "avenida": "Av. Agroecología",
+          "numero_oficina": 2468,
+          "ciudad": "Lima",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "coordinacion": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_proyecto": 6,
+      "nombre_proyecto": "Educación Ambiental",
+      "detalles": {
+        "categoria": "Educación",
+        "organizacion": {
+          "avenida": "Av. Planeta",
+          "numero_oficina": 3210,
+          "ciudad": "París",
+          "pais": {
+            "nombre_pais": "Francia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "coordinacion": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_proyecto": 7,
+      "nombre_proyecto": "Ahorro de Agua",
+      "detalles": {
+        "categoria": "Recursos Hídricos",
+        "organizacion": {
+          "avenida": "Av. Agua Limpia",
+          "numero_oficina": 6543,
+          "ciudad": "Quito",
+          "pais": {
+            "nombre_pais": "Ecuador"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "coordinacion": "800 777 999"
+        }
+      }
+    }
+  ]
+}

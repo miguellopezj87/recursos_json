@@ -1,0 +1,137 @@
+{
+  "requisitos_empleo": [
+    {
+      "id_requisito": 1,
+      "nombre_requisito": "Experiencia mínima",
+      "detalles": {
+        "valor": "2 años",
+        "oferta": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_oficina": 1234,
+          "ciudad": "Valparaíso",
+          "empresa": {
+            "nombre_empresa": "Tech Solutions"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 111 2222",
+          "consultas": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_requisito": 2,
+      "nombre_requisito": "Título profesional",
+      "detalles": {
+        "valor": "Ingeniería Informática",
+        "oferta": {
+          "avenida": "Av. Apoquindo",
+          "numero_oficina": 5678,
+          "ciudad": "Concepción",
+          "empresa": {
+            "nombre_empresa": "DataCorp"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 222 3333",
+          "consultas": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_requisito": 3,
+      "nombre_requisito": "Certificación",
+      "detalles": {
+        "valor": "AWS Associate",
+        "oferta": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_oficina": 910,
+          "ciudad": "Antofagasta",
+          "empresa": {
+            "nombre_empresa": "Cloud Experts"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 333 4444",
+          "consultas": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_requisito": 4,
+      "nombre_requisito": "Idiomas",
+      "detalles": {
+        "valor": "Inglés intermedio",
+        "oferta": {
+          "avenida": "Av. Central",
+          "numero_oficina": 1357,
+          "ciudad": "Temuco",
+          "empresa": {
+            "nombre_empresa": "Global Corp"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 444 5555",
+          "consultas": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_requisito": 5,
+      "nombre_requisito": "Habilidades blandas",
+      "detalles": {
+        "valor": "Trabajo en equipo",
+        "oferta": {
+          "avenida": "Av. Vitacura",
+          "numero_oficina": 2468,
+          "ciudad": "La Serena",
+          "empresa": {
+            "nombre_empresa": "SoftSkills"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 555 6666",
+          "consultas": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_requisito": 6,
+      "nombre_requisito": "Conocimientos técnicos",
+      "detalles": {
+        "valor": "Bases de datos SQL",
+        "oferta": {
+          "avenida": "Av. El Bosque",
+          "numero_oficina": 3210,
+          "ciudad": "Puerto Montt",
+          "empresa": {
+            "nombre_empresa": "DataWorks"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 666 7777",
+          "consultas": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_requisito": 7,
+      "nombre_requisito": "Disponibilidad",
+      "detalles": {
+        "valor": "Inmediata",
+        "oferta": {
+          "avenida": "Av. Los Libertadores",
+          "numero_oficina": 6543,
+          "ciudad": "Iquique",
+          "empresa": {
+            "nombre_empresa": "FastHire"
+          }
+        },
+        "contactos": {
+          "reclutamiento": "600 777 8888",
+          "consultas": "800 777 999"
+        }
+      }
+    }
+  ]
+}

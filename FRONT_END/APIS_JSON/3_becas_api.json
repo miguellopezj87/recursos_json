@@ -1,0 +1,137 @@
+{
+  "becas_universitarias": [
+    {
+      "codigo_beca": 1,
+      "nombre_beca": "Beca Excelencia Académica",
+      "informacion": {
+        "tipo_apoyo": "Arancel Completo",
+        "institucion": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero": 1234,
+          "ciudad": "Valparaíso",
+          "region": {
+            "nombre_region": "Región de Valparaíso"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "postulaciones": "800 111 333"
+        }
+      }
+    },
+    {
+      "codigo_beca": 2,
+      "nombre_beca": "Beca Mérito Regional",
+      "informacion": {
+        "tipo_apoyo": "Arancel Parcial",
+        "institucion": {
+          "avenida": "Av. Apoquindo",
+          "numero": 5678,
+          "ciudad": "Temuco",
+          "region": {
+            "nombre_region": "Región de La Araucanía"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "postulaciones": "800 222 444"
+        }
+      }
+    },
+    {
+      "codigo_beca": 3,
+      "nombre_beca": "Beca Talento Joven",
+      "informacion": {
+        "tipo_apoyo": "Arancel Completo",
+        "institucion": {
+          "avenida": "Av. Nueva Providencia",
+          "numero": 910,
+          "ciudad": "Antofagasta",
+          "region": {
+            "nombre_region": "Región de Antofagasta"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "postulaciones": "800 333 555"
+        }
+      }
+    },
+    {
+      "codigo_beca": 4,
+      "nombre_beca": "Beca Igualdad de Oportunidades",
+      "informacion": {
+        "tipo_apoyo": "Arancel Parcial",
+        "institucion": {
+          "avenida": "Av. Central",
+          "numero": 1357,
+          "ciudad": "Concepción",
+          "region": {
+            "nombre_region": "Región del Biobío"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "postulaciones": "800 444 666"
+        }
+      }
+    },
+    {
+      "codigo_beca": 5,
+      "nombre_beca": "Beca Inclusión Social",
+      "informacion": {
+        "tipo_apoyo": "Arancel Completo",
+        "institucion": {
+          "avenida": "Av. Vitacura",
+          "numero": 2468,
+          "ciudad": "La Serena",
+          "region": {
+            "nombre_region": "Región de Coquimbo"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "postulaciones": "800 555 777"
+        }
+      }
+    },
+    {
+      "codigo_beca": 6,
+      "nombre_beca": "Beca Deportiva Nacional",
+      "informacion": {
+        "tipo_apoyo": "Arancel Parcial",
+        "institucion": {
+          "avenida": "Av. El Bosque",
+          "numero": 3210,
+          "ciudad": "Puerto Montt",
+          "region": {
+            "nombre_region": "Región de Los Lagos"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "postulaciones": "800 666 888"
+        }
+      }
+    },
+    {
+      "codigo_beca": 7,
+      "nombre_beca": "Beca Rural Avanza",
+      "informacion": {
+        "tipo_apoyo": "Arancel Completo",
+        "institucion": {
+          "avenida": "Av. Los Libertadores",
+          "numero": 6543,
+          "ciudad": "Iquique",
+          "region": {
+            "nombre_region": "Región de Tarapacá"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "postulaciones": "800 777 999"
+        }
+      }
+    }
+  ]
+}

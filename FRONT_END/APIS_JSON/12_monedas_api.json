@@ -1,0 +1,137 @@
+{
+    "divisas_paises": [
+        {
+            "id_divisa": 1,
+            "nombre_divisa": "Dólar estadounidense",
+            "detalles": {
+                "codigo_iso": "USD",
+                "banco_central": {
+                    "avenida": "Av. Federal Reserve",
+                    "numero_edificio": 1234,
+                    "ciudad": "Washington",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 111 2222",
+                    "consultas": "800 111 333"
+                }
+            }
+        },
+        {
+            "id_divisa": 2,
+            "nombre_divisa": "Euro",
+            "detalles": {
+                "codigo_iso": "EUR",
+                "banco_central": {
+                    "avenida": "Av. European Central",
+                    "numero_edificio": 5678,
+                    "ciudad": "Fráncfort",
+                    "pais": {
+                        "nombre_pais": "Alemania"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 222 3333",
+                    "consultas": "800 222 444"
+                }
+            }
+        },
+        {
+            "id_divisa": 3,
+            "nombre_divisa": "Libra esterlina",
+            "detalles": {
+                "codigo_iso": "GBP",
+                "banco_central": {
+                    "avenida": "Av. Bank of England",
+                    "numero_edificio": 910,
+                    "ciudad": "Londres",
+                    "pais": {
+                        "nombre_pais": "Reino Unido"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 333 4444",
+                    "consultas": "800 333 555"
+                }
+            }
+        },
+        {
+            "id_divisa": 4,
+            "nombre_divisa": "Yen japonés",
+            "detalles": {
+                "codigo_iso": "JPY",
+                "banco_central": {
+                    "avenida": "Av. Bank of Japan",
+                    "numero_edificio": 1357,
+                    "ciudad": "Tokio",
+                    "pais": {
+                        "nombre_pais": "Japón"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 444 5555",
+                    "consultas": "800 444 666"
+                }
+            }
+        },
+        {
+            "id_divisa": 5,
+            "nombre_divisa": "Franco suizo",
+            "detalles": {
+                "codigo_iso": "CHF",
+                "banco_central": {
+                    "avenida": "Av. Swiss National",
+                    "numero_edificio": 2468,
+                    "ciudad": "Berna",
+                    "pais": {
+                        "nombre_pais": "Suiza"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 555 6666",
+                    "consultas": "800 555 777"
+                }
+            }
+        },
+        {
+            "id_divisa": 6,
+            "nombre_divisa": "Peso chileno",
+            "detalles": {
+                "codigo_iso": "CLP",
+                "banco_central": {
+                    "avenida": "Av. Banco Central",
+                    "numero_edificio": 3210,
+                    "ciudad": "Santiago",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 666 7777",
+                    "consultas": "800 666 888"
+                }
+            }
+        },
+        {
+            "id_divisa": 7,
+            "nombre_divisa": "Real brasileño",
+            "detalles": {
+                "codigo_iso": "BRL",
+                "banco_central": {
+                    "avenida": "Av. Banco Central",
+                    "numero_edificio": 6543,
+                    "ciudad": "Brasilia",
+                    "pais": {
+                        "nombre_pais": "Brasil"
+                    }
+                },
+                "contactos": {
+                    "atencion_publico": "600 777 8888",
+                    "consultas": "800 777 999"
+                }
+            }
+        }
+    ]
+}

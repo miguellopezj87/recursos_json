@@ -1,0 +1,137 @@
+{
+  "centros_innovacion": [
+    {
+      "id_centro": 1,
+      "nombre_centro": "Centro de Innovación UC",
+      "detalles": {
+        "especialidad": "Tecnología",
+        "ubicacion": {
+          "avenida": "Av. Vicuña Mackenna",
+          "numero_edificio": 1234,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "atencion": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_centro": 2,
+      "nombre_centro": "Centro Metropolitano de Diseño",
+      "detalles": {
+        "especialidad": "Diseño",
+        "ubicacion": {
+          "avenida": "Av. Villarino",
+          "numero_edificio": 5678,
+          "ciudad": "Buenos Aires",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "atencion": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_centro": 3,
+      "nombre_centro": "Centro de Innovação SENAI",
+      "detalles": {
+        "especialidad": "Industria",
+        "ubicacion": {
+          "avenida": "Av. Paulista",
+          "numero_edificio": 910,
+          "ciudad": "São Paulo",
+          "pais": {
+            "nombre_pais": "Brasil"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "atencion": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_centro": 4,
+      "nombre_centro": "Centro de Innovación Politécnico",
+      "detalles": {
+        "especialidad": "Educación",
+        "ubicacion": {
+          "avenida": "Av. Tecnológica",
+          "numero_edificio": 1357,
+          "ciudad": "Ciudad de México",
+          "pais": {
+            "nombre_pais": "México"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "atencion": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_centro": 5,
+      "nombre_centro": "Centro de Innovación Social",
+      "detalles": {
+        "especialidad": "Impacto Social",
+        "ubicacion": {
+          "avenida": "Av. Jiménez",
+          "numero_edificio": 2468,
+          "ciudad": "Bogotá",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "atencion": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_centro": 6,
+      "nombre_centro": "Centro de Innovación Agroindustrial",
+      "detalles": {
+        "especialidad": "Agroindustria",
+        "ubicacion": {
+          "avenida": "Av. Campo Verde",
+          "numero_edificio": 3210,
+          "ciudad": "Lima",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "atencion": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_centro": 7,
+      "nombre_centro": "Centro de Innovación y Emprendimiento",
+      "detalles": {
+        "especialidad": "Emprendimiento",
+        "ubicacion": {
+          "avenida": "Av. Libertad",
+          "numero_edificio": 6543,
+          "ciudad": "Quito",
+          "pais": {
+            "nombre_pais": "Ecuador"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "atencion": "800 777 999"
+        }
+      }
+    }
+  ]
+}

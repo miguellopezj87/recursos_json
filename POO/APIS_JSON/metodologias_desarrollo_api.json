@@ -1,0 +1,162 @@
+{
+    "listado_metodologias": [
+        {
+            "id": 1,
+            "nombre": "Agile",
+            "detalles": {
+                "descripcion": "Metodología iterativa y flexible que promueve la colaboración continua.",
+                "ventajas": [
+                    "Adaptación rápida a cambios",
+                    "Entrega continua de valor",
+                    "Fomenta la comunicación entre equipos"
+                ],
+                "usos": [
+                    "Desarrollo de software",
+                    "Gestión de proyectos",
+                    "Proyectos con requisitos cambiantes"
+                ],
+                "metodos": [
+                    "Scrum",
+                    "Kanban",
+                    "Extreme Programming (XP)"
+                ]
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Waterfall",
+            "detalles": {
+                "descripcion": "Metodología secuencial que sigue fases bien definidas.",
+                "ventajas": [
+                    "Estructura clara y fácil de entender",
+                    "Documentación completa en cada fase",
+                    "Ideal para proyectos con requisitos fijos"
+                ],
+                "usos": [
+                    "Proyectos pequeños y simples",
+                    "Desarrollo de software con requisitos estables",
+                    "Proyectos de infraestructura"
+                ],
+                "fases": [
+                    "Requisitos",
+                    "Diseño",
+                    "Implementación",
+                    "Verificación",
+                    "Mantenimiento"
+                ]
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Scrum",
+            "detalles": {
+                "descripcion": "Framework dentro de Agile que utiliza sprints para entregar productos.",
+                "ventajas": [
+                    "Mayor control y visibilidad del proyecto",
+                    "Feedback constante del cliente",
+                    "Equipos autoorganizados"
+                ],
+                "usos": [
+                    "Desarrollo de software",
+                    "Proyectos con cambios frecuentes",
+                    "Equipos multidisciplinarios"
+                ],
+                "roles": [
+                    "Scrum Master",
+                    "Product Owner",
+                    "Equipo de Desarrollo"
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Lean",
+            "detalles": {
+                "descripcion": "Enfocada en la eficiencia y eliminación de desperdicios.",
+                "ventajas": [
+                    "Optimiza recursos",
+                    "Fomenta la mejora continua",
+                    "Enfocada en el cliente"
+                ],
+                "usos": [
+                    "Startups y empresas en crecimiento",
+                    "Proyectos de innovación",
+                    "Desarrollo de productos"
+                ],
+                "principios": [
+                    "Identificar valor",
+                    "Mapear la cadena de valor",
+                    "Crear flujo",
+                    "Establecer un sistema de pull",
+                    "Perfeccionar"
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Kanban",
+            "detalles": {
+                "descripcion": "Método visual que permite gestionar el trabajo y optimizar el flujo.",
+                "ventajas": [
+                    "Flexibilidad en la planificación",
+                    "Visualización del trabajo en progreso",
+                    "Reducción de tiempos de espera"
+                ],
+                "usos": [
+                    "Desarrollo de software",
+                    "Gestión de proyectos",
+                    "Equipos que necesitan mejorar su flujo de trabajo"
+                ],
+                "elementos": [
+                    "Tablero Kanban",
+                    "Tarjetas",
+                    "Límites de trabajo en progreso"
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "DevOps",
+            "detalles": {
+                "descripcion": "Metodología que une desarrollo y operaciones para mejorar la colaboración.",
+                "ventajas": [
+                    "Automatización de procesos",
+                    "Mayor calidad en el software",
+                    "Implementación más rápida"
+                ],
+                "usos": [
+                    "Desarrollo de aplicaciones web",
+                    "Implementación de infraestructura",
+                    "Mejorar la colaboración entre equipos"
+                ],
+                "practicas": [
+                    "Integración continua",
+                    "Despliegue continuo",
+                    "Monitoreo y retroalimentación"
+                ]
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Extreme Programming (XP)",
+            "detalles": {
+                "descripcion": "Metodología Agile que enfatiza la calidad del software y la satisfacción del cliente.",
+                "ventajas": [
+                    "Entrega frecuente de software",
+                    "Involucra al cliente en el proceso",
+                    "Pruebas constantes para asegurar calidad"
+                ],
+                "usos": [
+                    "Proyectos con requisitos cambiantes",
+                    "Desarrollo de software crítico",
+                    "Equipos pequeños y colaborativos"
+                ],
+                "practicas": [
+                    "Programación en pareja",
+                    "Desarrollo guiado por pruebas",
+                    "Integración continua"
+                ]
+            }
+        }
+    ]
+}

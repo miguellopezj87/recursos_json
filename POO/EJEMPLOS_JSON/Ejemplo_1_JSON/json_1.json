@@ -1,0 +1,19 @@
+{
+    "mascotas": [
+        {
+            "id": 1,
+            "nombre": "Tony",
+            "edad": 2
+        },
+        {
+            "id": 2,
+            "nombre": "Cali",
+            "edad": 8
+        },
+        {
+            "id": 3,
+            "nombre": "Cuky",
+            "edad": 5
+        }
+    ]
+}

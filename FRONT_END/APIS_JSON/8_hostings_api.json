@@ -1,0 +1,137 @@
+{
+  "empresas_hosting": [
+    {
+      "id_hosting": 1,
+      "nombre_hosting": "Hosting Chile",
+      "detalles": {
+        "tipo_servicio": "Compartido",
+        "datacenter": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_datacenter": 1234,
+          "ciudad": "Valparaíso",
+          "region": {
+            "nombre_region": "Región de Valparaíso"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 111 2222",
+          "ventas": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_hosting": 2,
+      "nombre_hosting": "MiHosting",
+      "detalles": {
+        "tipo_servicio": "VPS",
+        "datacenter": {
+          "avenida": "Av. Apoquindo",
+          "numero_datacenter": 5678,
+          "ciudad": "Concepción",
+          "region": {
+            "nombre_region": "Región del Biobío"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 222 3333",
+          "ventas": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_hosting": 3,
+      "nombre_hosting": "HostingPro",
+      "detalles": {
+        "tipo_servicio": "Cloud",
+        "datacenter": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_datacenter": 910,
+          "ciudad": "La Serena",
+          "region": {
+            "nombre_region": "Región de Coquimbo"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 333 4444",
+          "ventas": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_hosting": 4,
+      "nombre_hosting": "MegaHosting",
+      "detalles": {
+        "tipo_servicio": "Dedicado",
+        "datacenter": {
+          "avenida": "Av. Central",
+          "numero_datacenter": 1357,
+          "ciudad": "Antofagasta",
+          "region": {
+            "nombre_region": "Región de Antofagasta"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 444 5555",
+          "ventas": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_hosting": 5,
+      "nombre_hosting": "WebHostingPro",
+      "detalles": {
+        "tipo_servicio": "Reseller",
+        "datacenter": {
+          "avenida": "Av. Vitacura",
+          "numero_datacenter": 2468,
+          "ciudad": "Temuco",
+          "region": {
+            "nombre_region": "Región de La Araucanía"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 555 6666",
+          "ventas": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_hosting": 6,
+      "nombre_hosting": "HostTotal",
+      "detalles": {
+        "tipo_servicio": "Cloud",
+        "datacenter": {
+          "avenida": "Av. El Bosque",
+          "numero_datacenter": 3210,
+          "ciudad": "Puerto Montt",
+          "region": {
+            "nombre_region": "Región de Los Lagos"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 666 7777",
+          "ventas": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_hosting": 7,
+      "nombre_hosting": "FastHost",
+      "detalles": {
+        "tipo_servicio": "VPS",
+        "datacenter": {
+          "avenida": "Av. Los Libertadores",
+          "numero_datacenter": 6543,
+          "ciudad": "Iquique",
+          "region": {
+            "nombre_region": "Región de Tarapacá"
+          }
+        },
+        "contactos": {
+          "soporte_tecnico": "600 777 8888",
+          "ventas": "800 777 999"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "instituciones_educativas": [
+    {
+      "id_institucion": 1,
+      "nombre_institucion": "Colegio Nacional",
+      "detalles": {
+        "tipo": "Particular Subvencionado",
+        "sede": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_sede": 1234,
+          "ciudad": "Valparaíso",
+          "region": {
+            "nombre_region": "Región de Valparaíso"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 111 2222",
+          "informaciones": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_institucion": 2,
+      "nombre_institucion": "Liceo Bicentenario",
+      "detalles": {
+        "tipo": "Municipal",
+        "sede": {
+          "avenida": "Av. Apoquindo",
+          "numero_sede": 5678,
+          "ciudad": "Concepción",
+          "region": {
+            "nombre_region": "Región del Biobío"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 222 3333",
+          "informaciones": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_institucion": 3,
+      "nombre_institucion": "Colegio San Ignacio",
+      "detalles": {
+        "tipo": "Particular Pagado",
+        "sede": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_sede": 910,
+          "ciudad": "La Serena",
+          "region": {
+            "nombre_region": "Región de Coquimbo"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 333 4444",
+          "informaciones": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_institucion": 4,
+      "nombre_institucion": "Liceo Técnico",
+      "detalles": {
+        "tipo": "Municipal",
+        "sede": {
+          "avenida": "Av. Central",
+          "numero_sede": 1357,
+          "ciudad": "Antofagasta",
+          "region": {
+            "nombre_region": "Región de Antofagasta"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 444 5555",
+          "informaciones": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_institucion": 5,
+      "nombre_institucion": "Colegio La Salle",
+      "detalles": {
+        "tipo": "Particular Subvencionado",
+        "sede": {
+          "avenida": "Av. Vitacura",
+          "numero_sede": 2468,
+          "ciudad": "Temuco",
+          "region": {
+            "nombre_region": "Región de La Araucanía"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 555 6666",
+          "informaciones": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_institucion": 6,
+      "nombre_institucion": "Colegio Alemán",
+      "detalles": {
+        "tipo": "Particular Pagado",
+        "sede": {
+          "avenida": "Av. El Bosque",
+          "numero_sede": 3210,
+          "ciudad": "Puerto Montt",
+          "region": {
+            "nombre_region": "Región de Los Lagos"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 666 7777",
+          "informaciones": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_institucion": 7,
+      "nombre_institucion": "Liceo Gabriela Mistral",
+      "detalles": {
+        "tipo": "Municipal",
+        "sede": {
+          "avenida": "Av. Los Libertadores",
+          "numero_sede": 6543,
+          "ciudad": "Iquique",
+          "region": {
+            "nombre_region": "Región de Tarapacá"
+          }
+        },
+        "contactos": {
+          "admisiones": "600 777 8888",
+          "informaciones": "800 777 999"
+        }
+      }
+    }
+  ]
+}

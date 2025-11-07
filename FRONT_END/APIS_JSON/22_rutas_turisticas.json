@@ -1,0 +1,137 @@
+{
+  "rutas_turisticas": [
+    {
+      "id_ruta": 1,
+      "nombre_ruta": "Ruta del Vino",
+      "detalles": {
+        "tipo": "Gastronómica",
+        "operador": {
+          "avenida": "Av. Valle Central",
+          "numero_oficina": 1234,
+          "ciudad": "Santa Cruz",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reservas": "600 111 2222",
+          "informaciones": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_ruta": 2,
+      "nombre_ruta": "Ruta de los Lagos",
+      "detalles": {
+        "tipo": "Natural",
+        "operador": {
+          "avenida": "Av. Llanquihue",
+          "numero_oficina": 5678,
+          "ciudad": "Bariloche",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "reservas": "600 222 3333",
+          "informaciones": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_ruta": 3,
+      "nombre_ruta": "Ruta del Desierto",
+      "detalles": {
+        "tipo": "Aventura",
+        "operador": {
+          "avenida": "Av. Atacama",
+          "numero_oficina": 910,
+          "ciudad": "San Pedro de Atacama",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reservas": "600 333 4444",
+          "informaciones": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_ruta": 4,
+      "nombre_ruta": "Ruta Austral",
+      "detalles": {
+        "tipo": "Escénica",
+        "operador": {
+          "avenida": "Av. Carretera Austral",
+          "numero_oficina": 1357,
+          "ciudad": "Coyhaique",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "reservas": "600 444 5555",
+          "informaciones": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_ruta": 5,
+      "nombre_ruta": "Ruta de los Parques",
+      "detalles": {
+        "tipo": "Natural",
+        "operador": {
+          "avenida": "Av. Conservación",
+          "numero_oficina": 2468,
+          "ciudad": "Cusco",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "reservas": "600 555 6666",
+          "informaciones": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_ruta": 6,
+      "nombre_ruta": "Ruta de la Cordillera",
+      "detalles": {
+        "tipo": "Aventura",
+        "operador": {
+          "avenida": "Av. Andes",
+          "numero_oficina": 3210,
+          "ciudad": "Quito",
+          "pais": {
+            "nombre_pais": "Ecuador"
+          }
+        },
+        "contactos": {
+          "reservas": "600 666 7777",
+          "informaciones": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_ruta": 7,
+      "nombre_ruta": "Ruta Patrimonial",
+      "detalles": {
+        "tipo": "Cultural",
+        "operador": {
+          "avenida": "Av. Historia",
+          "numero_oficina": 6543,
+          "ciudad": "Cartagena",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "reservas": "600 777 8888",
+          "informaciones": "800 777 999"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+    "listado_servicios_nube": [
+        {
+            "id": 1,
+            "nombre": "Amazon EC2",
+            "detalles": {
+                "descripcion": "Servicio de computación en la nube que proporciona capacidad de escalado en la nube.",
+                "ventajas": [
+                    "Escalabilidad bajo demanda",
+                    "Variedad de tipos de instancias",
+                    "Integración con otros servicios de AWS"
+                ],
+                "usos": [
+                    "Despliegue de aplicaciones web",
+                    "Análisis de datos",
+                    "Almacenamiento de datos"
+                ],
+                "creador": "Amazon Web Services",
+                "anio_lanzamiento": 2006,
+                "url": "https://aws.amazon.com/ec2/"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Google Cloud Compute Engine",
+            "detalles": {
+                "descripcion": "Servicio que permite crear y ejecutar máquinas virtuales en la infraestructura de Google.",
+                "ventajas": [
+                    "Rendimiento alto y fiable",
+                    "Precios competitivos",
+                    "Integración con herramientas de Google"
+                ],
+                "usos": [
+                    "Aplicaciones de análisis y Big Data",
+                    "Desarrollo de software",
+                    "Hosting de aplicaciones web"
+                ],
+                "creador": "Google",
+                "anio_lanzamiento": 2012,
+                "url": "https://cloud.google.com/compute"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Microsoft Azure Virtual Machines",
+            "detalles": {
+                "descripcion": "Permite crear y gestionar máquinas virtuales en la nube de Microsoft Azure.",
+                "ventajas": [
+                    "Integración con servicios de Microsoft",
+                    "Escalabilidad y disponibilidad",
+                    "Soporte para múltiples sistemas operativos"
+                ],
+                "usos": [
+                    "Desarrollo y pruebas",
+                    "Despliegue de aplicaciones",
+                    "Recuperación ante desastres"
+                ],
+                "creador": "Microsoft",
+                "anio_lanzamiento": 2010,
+                "url": "https://azure.microsoft.com/services/virtual-machines/"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "IBM Cloud Virtual Servers",
+            "detalles": {
+                "descripcion": "Ofrece máquinas virtuales escalables y seguras en la infraestructura de IBM.",
+                "ventajas": [
+                    "Configuraciones flexibles",
+                    "Seguridad avanzada",
+                    "Integración con herramientas de inteligencia artificial"
+                ],
+                "usos": [
+                    "Aplicaciones empresariales",
+                    "Soluciones de inteligencia artificial",
+                    "Desarrollo y pruebas"
+                ],
+                "creador": "IBM",
+                "anio_lanzamiento": 2014,
+                "url": "https://www.ibm.com/cloud/virtual-servers"
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "DigitalOcean Droplets",
+            "detalles": {
+                "descripcion": "Máquinas virtuales simples y eficientes para desarrolladores.",
+                "ventajas": [
+                    "Configuración rápida y sencilla",
+                    "Precios transparentes",
+                    "Fácil de escalar"
+                ],
+                "usos": [
+                    "Despliegue de aplicaciones web",
+                    "Entornos de desarrollo",
+                    "Alojamiento de bases de datos"
+                ],
+                "creador": "DigitalOcean",
+                "anio_lanzamiento": 2011,
+                "url": "https://www.digitalocean.com/products/droplets/"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Linode",
+            "detalles": {
+                "descripcion": "Proporciona máquinas virtuales de alto rendimiento con una interfaz sencilla.",
+                "ventajas": [
+                    "Precios competitivos",
+                    "Rendimiento consistente",
+                    "Soporte técnico excepcional"
+                ],
+                "usos": [
+                    "Desarrollo de aplicaciones",
+                    "Alojamiento de sitios web",
+                    "Gestión de servidores"
+                ],
+                "creador": "Linode LLC",
+                "anio_lanzamiento": 2003,
+                "url": "https://www.linode.com/"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Vultr",
+            "detalles": {
+                "descripcion": "Ofrece máquinas virtuales en múltiples ubicaciones alrededor del mundo.",
+                "ventajas": [
+                    "Implementación rápida",
+                    "Precios flexibles",
+                    "Opciones de almacenamiento en bloque"
+                ],
+                "usos": [
+                    "Aplicaciones en la nube",
+                    "Almacenamiento de datos",
+                    "Entornos de desarrollo"
+                ],
+                "creador": "Vultr Holdings LLC",
+                "anio_lanzamiento": 2014,
+                "url": "https://www.vultr.com/"
+            }
+        }
+    ]
+}

@@ -1,0 +1,137 @@
+{
+  "capacitaciones_empresariales": [
+    {
+      "codigo_capacitacion": 1,
+      "nombre_capacitacion": "Liderazgo Efectivo",
+      "informacion": {
+        "modalidad": "Presencial",
+        "centro": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_centro": 1234,
+          "comuna": "Valparaíso",
+          "sector": {
+            "nombre_sector": "Sector Centro"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 111 2222",
+          "consultas": "800 111 333"
+        }
+      }
+    },
+    {
+      "codigo_capacitacion": 2,
+      "nombre_capacitacion": "Gestión de Proyectos",
+      "informacion": {
+        "modalidad": "Online",
+        "centro": {
+          "avenida": "Av. Apoquindo",
+          "numero_centro": 5678,
+          "comuna": "Concepción",
+          "sector": {
+            "nombre_sector": "Sector Centro"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 222 3333",
+          "consultas": "800 222 444"
+        }
+      }
+    },
+    {
+      "codigo_capacitacion": 3,
+      "nombre_capacitacion": "Finanzas Corporativas",
+      "informacion": {
+        "modalidad": "Presencial",
+        "centro": {
+          "avenida": "Av. Nueva Providencia",
+          "numero_centro": 910,
+          "comuna": "Antofagasta",
+          "sector": {
+            "nombre_sector": "Sector Norte"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 333 4444",
+          "consultas": "800 333 555"
+        }
+      }
+    },
+    {
+      "codigo_capacitacion": 4,
+      "nombre_capacitacion": "Marketing Digital",
+      "informacion": {
+        "modalidad": "Semipresencial",
+        "centro": {
+          "avenida": "Av. Central",
+          "numero_centro": 1357,
+          "comuna": "La Serena",
+          "sector": {
+            "nombre_sector": "Sector Norte"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 444 5555",
+          "consultas": "800 444 666"
+        }
+      }
+    },
+    {
+      "codigo_capacitacion": 5,
+      "nombre_capacitacion": "Transformación Digital",
+      "informacion": {
+        "modalidad": "Presencial",
+        "centro": {
+          "avenida": "Av. Vitacura",
+          "numero_centro": 2468,
+          "comuna": "Temuco",
+          "sector": {
+            "nombre_sector": "Sector Sur"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 555 6666",
+          "consultas": "800 555 777"
+        }
+      }
+    },
+    {
+      "codigo_capacitacion": 6,
+      "nombre_capacitacion": "Atención al Cliente",
+      "informacion": {
+        "modalidad": "Online",
+        "centro": {
+          "avenida": "Av. El Bosque",
+          "numero_centro": 3210,
+          "comuna": "Puerto Montt",
+          "sector": {
+            "nombre_sector": "Sector Sur"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 666 7777",
+          "consultas": "800 666 888"
+        }
+      }
+    },
+    {
+      "codigo_capacitacion": 7,
+      "nombre_capacitacion": "Gestión de Personas",
+      "informacion": {
+        "modalidad": "Semipresencial",
+        "centro": {
+          "avenida": "Av. Los Libertadores",
+          "numero_centro": 6543,
+          "comuna": "Iquique",
+          "sector": {
+            "nombre_sector": "Sector Norte"
+          }
+        },
+        "contactos": {
+          "inscripciones": "600 777 8888",
+          "consultas": "800 777 999"
+        }
+      }
+    }
+  ]
+}

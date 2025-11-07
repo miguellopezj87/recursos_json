@@ -1,0 +1,116 @@
+{
+    "listado_ofertas": [
+        {
+            "id": 1,
+            "titulo": "Analista de Datos",
+            "detalles": {
+                "tipo": "Oferta Laboral",
+                "empresa": "Data Insights",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Título en Estadística o afines",
+                    "Experiencia mínima de 2 años",
+                    "Manejo de herramientas de análisis de datos"
+                ],
+                "descripcion": "Responsable de analizar y visualizar datos para la toma de decisiones.",
+                "salario": 1200000
+            }
+        },
+        {
+            "id": 2,
+            "titulo": "Desarrollador Full Stack",
+            "detalles": {
+                "tipo": "Oferta Laboral",
+                "empresa": "Tech Innovators",
+                "ubicacion": "Remoto",
+                "requisitos": [
+                    "Título en Ingeniería en Computación",
+                    "Experiencia en JavaScript y Python",
+                    "Conocimientos en bases de datos"
+                ],
+                "descripcion": "Desarrollar aplicaciones web y colaborar en proyectos de software.",
+                "salario": 1400000
+            }
+        },
+        {
+            "id": 3,
+            "titulo": "Gerente de Marketing Digital",
+            "detalles": {
+                "tipo": "Ascenso",
+                "empresa": "Marketing Solutions",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Experiencia previa en marketing digital",
+                    "Liderar equipos de trabajo",
+                    "Conocimientos en SEO y SEM"
+                ],
+                "descripcion": "Liderar la estrategia de marketing digital de la empresa.",
+                "nuevo_salario": 1800000
+            }
+        },
+        {
+            "id": 4,
+            "titulo": "Coordinador de Recursos Humanos",
+            "detalles": {
+                "tipo": "Oferta Laboral",
+                "empresa": "HR Corp",
+                "ubicacion": "Valparaíso",
+                "requisitos": [
+                    "Título en Psicología o Recursos Humanos",
+                    "Experiencia mínima de 3 años",
+                    "Conocimientos en legislación laboral"
+                ],
+                "descripcion": "Gestionar procesos de reclutamiento y desarrollo de talento.",
+                "salario": 1100000
+            }
+        },
+        {
+            "id": 5,
+            "titulo": "Promotor de Ventas",
+            "detalles": {
+                "tipo": "Oferta Laboral",
+                "empresa": "Ventas Exitosas",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Experiencia en ventas",
+                    "Habilidades de comunicación",
+                    "Trabajo en equipo"
+                ],
+                "descripcion": "Promover productos y aumentar las ventas en el punto de venta.",
+                "salario": 800000
+            }
+        },
+        {
+            "id": 6,
+            "titulo": "Jefe de Proyectos",
+            "detalles": {
+                "tipo": "Ascenso",
+                "empresa": "Project Management Co.",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Experiencia previa en gestión de proyectos",
+                    "Certificación PMP",
+                    "Liderazgo de equipos"
+                ],
+                "descripcion": "Supervisar proyectos y garantizar su ejecución en tiempo y forma.",
+                "nuevo_salario": 2000000
+            }
+        },
+        {
+            "id": 7,
+            "titulo": "Asistente Administrativo",
+            "detalles": {
+                "tipo": "Oferta Laboral",
+                "empresa": "Admin Solutions",
+                "ubicacion": "Santiago",
+                "requisitos": [
+                    "Experiencia en administración",
+                    "Manejo de Excel y Word",
+                    "Organización y atención al detalle"
+                ],
+                "descripcion": "Apoyar en tareas administrativas y de oficina.",
+                "salario": 700000
+            }
+        }
+    ]
+}

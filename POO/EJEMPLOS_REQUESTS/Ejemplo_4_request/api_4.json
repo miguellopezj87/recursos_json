@@ -1,0 +1,180 @@
+{
+    "listado_paises": [
+        {
+            "id": 1,
+            "nombre": "Argentina",
+            "detalles": {
+                "capital": "Buenos Aires",
+                "poblacion": 45195777,
+                "continente": {
+                    "nombre": "Sudamérica",
+                    "codigo": "SA"
+                },
+                "idioma_oficial": {
+                    "nombre": "Español",
+                    "dialectos": [
+                        "Rioplatense",
+                        "Cuyo",
+                        "Norteni"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Peso argentino",
+                    "codigo": "ARS",
+                    "simbolo": "$"
+                },
+                "abreviatura": "ARG"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Brasil",
+            "detalles": {
+                "capital": "Brasilia",
+                "poblacion": 213993437,
+                "continente": {
+                    "nombre": "Sudamérica",
+                    "codigo": "SA"
+                },
+                "idioma_oficial": {
+                    "nombre": "Portugués",
+                    "dialectos": [
+                        "Brasileño",
+                        "Europeo"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Real brasileño",
+                    "codigo": "BRL",
+                    "simbolo": "R$"
+                },
+                "abreviatura": "BRA"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Chile",
+            "detalles": {
+                "capital": "Santiago",
+                "poblacion": 19212390,
+                "continente": {
+                    "nombre": "Sudamérica",
+                    "codigo": "SA"
+                },
+                "idioma_oficial": {
+                    "nombre": "Español",
+                    "dialectos": [
+                        "Chileno",
+                        "Castellano"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Peso chileno",
+                    "codigo": "CLP",
+                    "simbolo": "$"
+                },
+                "abreviatura": "CHL"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Francia",
+            "detalles": {
+                "capital": "París",
+                "poblacion": 65273511,
+                "continente": {
+                    "nombre": "Europa",
+                    "codigo": "EU"
+                },
+                "idioma_oficial": {
+                    "nombre": "Francés",
+                    "dialectos": [
+                        "Francés estándar",
+                        "Francés canadiense"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Euro",
+                    "codigo": "EUR",
+                    "simbolo": "€"
+                },
+                "abreviatura": "FRA"
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Alemania",
+            "detalles": {
+                "capital": "Berlín",
+                "poblacion": 83783942,
+                "continente": {
+                    "nombre": "Europa",
+                    "codigo": "EU"
+                },
+                "idioma_oficial": {
+                    "nombre": "Alemán",
+                    "dialectos": [
+                        "Alemán estándar",
+                        "Alemán suizo"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Euro",
+                    "codigo": "EUR",
+                    "simbolo": "€"
+                },
+                "abreviatura": "DEU"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Japón",
+            "detalles": {
+                "capital": "Tokio",
+                "poblacion": 126476461,
+                "continente": {
+                    "nombre": "Asia",
+                    "codigo": "AS"
+                },
+                "idioma_oficial": {
+                    "nombre": "Japonés",
+                    "dialectos": [
+                        "Japonés estándar",
+                        "Dialecto de Kansai"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Yen japonés",
+                    "codigo": "JPY",
+                    "simbolo": "¥"
+                },
+                "abreviatura": "JPN"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "India",
+            "detalles": {
+                "capital": "Nueva Delhi",
+                "poblacion": 1380004385,
+                "continente": {
+                    "nombre": "Asia",
+                    "codigo": "AS"
+                },
+                "idioma_oficial": {
+                    "nombre": "Hindi",
+                    "dialectos": [
+                        "Hindi estándar",
+                        "Hindi dialectal"
+                    ]
+                },
+                "moneda": {
+                    "nombre": "Rupia india",
+                    "codigo": "INR",
+                    "simbolo": "₹"
+                },
+                "abreviatura": "IND"
+            }
+        }
+    ]
+}

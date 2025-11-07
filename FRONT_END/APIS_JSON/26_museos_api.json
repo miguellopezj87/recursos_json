@@ -1,0 +1,137 @@
+{
+  "museos_latinoamericanos": [
+    {
+      "id_museo": 1,
+      "nombre_museo": "Museo Nacional de Bellas Artes",
+      "detalles": {
+        "categoria": "Arte",
+        "ubicacion": {
+          "avenida": "Av. Libertador Bernardo O'Higgins",
+          "numero_edificio": 1234,
+          "ciudad": "Santiago",
+          "pais": {
+            "nombre_pais": "Chile"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 111 2222",
+          "reservas": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_museo": 2,
+      "nombre_museo": "Museo Nacional de Bellas Artes de Buenos Aires",
+      "detalles": {
+        "categoria": "Arte",
+        "ubicacion": {
+          "avenida": "Av. Libertador",
+          "numero_edificio": 5678,
+          "ciudad": "Buenos Aires",
+          "pais": {
+            "nombre_pais": "Argentina"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 222 3333",
+          "reservas": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_museo": 3,
+      "nombre_museo": "Museo de Arte de São Paulo",
+      "detalles": {
+        "categoria": "Arte Moderno",
+        "ubicacion": {
+          "avenida": "Av. Paulista",
+          "numero_edificio": 910,
+          "ciudad": "São Paulo",
+          "pais": {
+            "nombre_pais": "Brasil"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 333 4444",
+          "reservas": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_museo": 4,
+      "nombre_museo": "Museo Nacional de Antropología",
+      "detalles": {
+        "categoria": "Antropología",
+        "ubicacion": {
+          "avenida": "Av. Reforma",
+          "numero_edificio": 1357,
+          "ciudad": "Ciudad de México",
+          "pais": {
+            "nombre_pais": "México"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 444 5555",
+          "reservas": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_museo": 5,
+      "nombre_museo": "Museo del Oro",
+      "detalles": {
+        "categoria": "Historia",
+        "ubicacion": {
+          "avenida": "Av. Jiménez",
+          "numero_edificio": 2468,
+          "ciudad": "Bogotá",
+          "pais": {
+            "nombre_pais": "Colombia"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 555 6666",
+          "reservas": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_museo": 6,
+      "nombre_museo": "Museo Larco",
+      "detalles": {
+        "categoria": "Arqueología",
+        "ubicacion": {
+          "avenida": "Av. Bolívar",
+          "numero_edificio": 3210,
+          "ciudad": "Lima",
+          "pais": {
+            "nombre_pais": "Perú"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 666 7777",
+          "reservas": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_museo": 7,
+      "nombre_museo": "Museo Nacional de Costa Rica",
+      "detalles": {
+        "categoria": "Historia Natural",
+        "ubicacion": {
+          "avenida": "Av. Segunda",
+          "numero_edificio": 6543,
+          "ciudad": "San José",
+          "pais": {
+            "nombre_pais": "Costa Rica"
+          }
+        },
+        "contactos": {
+          "informaciones": "600 777 8888",
+          "reservas": "800 777 999"
+        }
+      }
+    }
+  ]
+}

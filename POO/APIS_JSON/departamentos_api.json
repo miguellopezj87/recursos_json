@@ -1,0 +1,172 @@
+{
+    "listado_departamentos": [
+        {
+            "id": 1,
+            "titulo": "Departamento de Recursos Humanos",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Gestión de reclutamiento",
+                    "Desarrollo de talento",
+                    "Administración de beneficios"
+                ],
+                "descripcion": "Encargado de la gestión del capital humano de la empresa.",
+                "número_empleados": 15,
+                "lider": {
+                    "nombre": "María González",
+                    "correo": "maria.gonzalez@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Implementación de un nuevo sistema de gestión de talentos",
+                    "Programa de bienestar para empleados"
+                ]
+            }
+        },
+        {
+            "id": 2,
+            "titulo": "Departamento de Marketing",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Desarrollo de campañas publicitarias",
+                    "Análisis de mercado",
+                    "Gestión de redes sociales"
+                ],
+                "descripcion": "Responsable de la promoción y posicionamiento de la marca.",
+                "número_empleados": 10,
+                "lider": {
+                    "nombre": "Carlos Pérez",
+                    "correo": "carlos.perez@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Lanzamiento de la nueva campaña de productos",
+                    "Estudio de satisfacción del cliente"
+                ]
+            }
+        },
+        {
+            "id": 3,
+            "titulo": "Departamento de Ventas",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Gestión de relaciones con clientes",
+                    "Cierre de ventas",
+                    "Análisis de ventas"
+                ],
+                "descripcion": "Encargado de la venta de productos y servicios.",
+                "número_empleados": 20,
+                "lider": {
+                    "nombre": "Laura Méndez",
+                    "correo": "laura.mendez@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Expansión de mercado en el sur del país",
+                    "Entrenamiento en técnicas de ventas"
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "titulo": "Departamento de Tecnología de la Información",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Mantenimiento de sistemas informáticos",
+                    "Desarrollo de software",
+                    "Soporte técnico"
+                ],
+                "descripcion": "Encargado de la infraestructura tecnológica de la empresa.",
+                "número_empleados": 12,
+                "lider": {
+                    "nombre": "Javier Torres",
+                    "correo": "javier.torres@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Migración a la nube",
+                    "Desarrollo de una nueva aplicación interna"
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "titulo": "Departamento de Finanzas",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Gestión de presupuestos",
+                    "Contabilidad",
+                    "Análisis financiero"
+                ],
+                "descripcion": "Responsable de la administración de los recursos financieros.",
+                "número_empleados": 8,
+                "lider": {
+                    "nombre": "Patricia Silva",
+                    "correo": "patricia.silva@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Optimización del proceso de informes financieros",
+                    "Análisis de costos"
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "titulo": "Departamento de Atención al Cliente",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Resolución de consultas",
+                    "Gestión de reclamos",
+                    "Asesoramiento a clientes"
+                ],
+                "descripcion": "Encargado de mantener la satisfacción del cliente.",
+                "número_empleados": 10,
+                "lider": {
+                    "nombre": "Roberto Castillo",
+                    "correo": "roberto.castillo@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Mejoras en el sistema de gestión de consultas",
+                    "Capacitación en atención al cliente"
+                ]
+            }
+        },
+        {
+            "id": 7,
+            "titulo": "Departamento de Logística",
+            "detalles": {
+                "tipo": "Departamento",
+                "empresa": "Innovatech",
+                "ubicacion": "Santiago",
+                "responsabilidades": [
+                    "Gestión de inventarios",
+                    "Coordinación de envíos",
+                    "Optimización de procesos logísticos"
+                ],
+                "descripcion": "Responsable de la gestión de la cadena de suministro.",
+                "número_empleados": 5,
+                "lider": {
+                    "nombre": "Sofía López",
+                    "correo": "sofia.lopez@innovatech.cl"
+                },
+                "proyectos_actuales": [
+                    "Implementación de un nuevo sistema de gestión de inventarios",
+                    "Rediseño de la cadena de suministro"
+                ]
+            }
+        }
+    ]
+}

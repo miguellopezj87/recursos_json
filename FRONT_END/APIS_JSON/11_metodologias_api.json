@@ -1,0 +1,137 @@
+{
+    "metodologias_programacion": [
+        {
+            "id_metodologia": 1,
+            "nombre_metodologia": "Scrum",
+            "detalles": {
+                "tipo": "Ágil",
+                "organizacion": {
+                    "avenida": "Av. Agile",
+                    "numero_oficina": 1234,
+                    "ciudad": "Boston",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 111 2222",
+                    "certificaciones": "800 111 333"
+                }
+            }
+        },
+        {
+            "id_metodologia": 2,
+            "nombre_metodologia": "Kanban",
+            "detalles": {
+                "tipo": "Ágil",
+                "organizacion": {
+                    "avenida": "Av. Lean",
+                    "numero_oficina": 5678,
+                    "ciudad": "Tokio",
+                    "pais": {
+                        "nombre_pais": "Japón"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 222 3333",
+                    "certificaciones": "800 222 444"
+                }
+            }
+        },
+        {
+            "id_metodologia": 3,
+            "nombre_metodologia": "XP (Extreme Programming)",
+            "detalles": {
+                "tipo": "Ágil",
+                "organizacion": {
+                    "avenida": "Av. Refactoring",
+                    "numero_oficina": 910,
+                    "ciudad": "San Francisco",
+                    "pais": {
+                        "nombre_pais": "Estados Unidos"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 333 4444",
+                    "certificaciones": "800 333 555"
+                }
+            }
+        },
+        {
+            "id_metodologia": 4,
+            "nombre_metodologia": "Waterfall",
+            "detalles": {
+                "tipo": "Tradicional",
+                "organizacion": {
+                    "avenida": "Av. Cascade",
+                    "numero_oficina": 1357,
+                    "ciudad": "Londres",
+                    "pais": {
+                        "nombre_pais": "Reino Unido"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 444 5555",
+                    "certificaciones": "800 444 666"
+                }
+            }
+        },
+        {
+            "id_metodologia": 5,
+            "nombre_metodologia": "RAD",
+            "detalles": {
+                "tipo": "Iterativa",
+                "organizacion": {
+                    "avenida": "Av. Rapid",
+                    "numero_oficina": 2468,
+                    "ciudad": "París",
+                    "pais": {
+                        "nombre_pais": "Francia"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 555 6666",
+                    "certificaciones": "800 555 777"
+                }
+            }
+        },
+        {
+            "id_metodologia": 6,
+            "nombre_metodologia": "Prototyping",
+            "detalles": {
+                "tipo": "Iterativa",
+                "organizacion": {
+                    "avenida": "Av. Mockup",
+                    "numero_oficina": 3210,
+                    "ciudad": "Berlín",
+                    "pais": {
+                        "nombre_pais": "Alemania"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 666 7777",
+                    "certificaciones": "800 666 888"
+                }
+            }
+        },
+        {
+            "id_metodologia": 7,
+            "nombre_metodologia": "Spiral",
+            "detalles": {
+                "tipo": "Iterativa",
+                "organizacion": {
+                    "avenida": "Av. Spiral",
+                    "numero_oficina": 6543,
+                    "ciudad": "Madrid",
+                    "pais": {
+                        "nombre_pais": "España"
+                    }
+                },
+                "contactos": {
+                    "consultas": "600 777 8888",
+                    "certificaciones": "800 777 999"
+                }
+            }
+        }
+    ]
+}

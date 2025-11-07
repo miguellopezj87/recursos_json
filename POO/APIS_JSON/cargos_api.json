@@ -1,0 +1,102 @@
+{
+    "listado_cargos": [
+        {
+            "id": 1,
+            "nombre": "Gerente de Ventas",
+            "detalles": {
+                "empresa": "Comercial XYZ",
+                "sector": "Comercio",
+                "responsabilidades": [
+                    "Desarrollar estrategias de ventas",
+                    "Gestionar el equipo de ventas",
+                    "Analizar el mercado"
+                ],
+                "experiencia_recomendada": 5
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Desarrollador Backend",
+            "detalles": {
+                "empresa": "Tech Solutions",
+                "sector": "Desarrollo de Software",
+                "responsabilidades": [
+                    "Implementar APIs",
+                    "Optimizar bases de datos",
+                    "Colaborar en el diseño del sistema"
+                ],
+                "experiencia_recomendada": 3
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Gerente de Marketing",
+            "detalles": {
+                "empresa": "Comercial ABC",
+                "sector": "Comercio",
+                "responsabilidades": [
+                    "Planificar campañas publicitarias",
+                    "Analizar métricas de marketing",
+                    "Gestionar relaciones con clientes"
+                ],
+                "experiencia_recomendada": 4
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Desarrollador Frontend",
+            "detalles": {
+                "empresa": "Innovatech",
+                "sector": "Desarrollo de Software",
+                "responsabilidades": [
+                    "Diseñar interfaces de usuario",
+                    "Implementar maquetas",
+                    "Colaborar con el equipo de UX"
+                ],
+                "experiencia_recomendada": 2
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Analista de Finanzas",
+            "detalles": {
+                "empresa": "Finanzas SA",
+                "sector": "Comercio",
+                "responsabilidades": [
+                    "Preparar informes financieros",
+                    "Realizar análisis de costos",
+                    "Gestionar presupuestos"
+                ],
+                "experiencia_recomendada": 3
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Scrum Master",
+            "detalles": {
+                "empresa": "Dev Team",
+                "sector": "Desarrollo de Software",
+                "responsabilidades": [
+                    "Facilitar reuniones Scrum",
+                    "Eliminar impedimentos del equipo",
+                    "Promover la cultura ágil"
+                ],
+                "experiencia_recomendada": 4
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Gerente de Producto",
+            "detalles": {
+                "empresa": "StartUp Innovations",
+                "sector": "Desarrollo de Software",
+                "responsabilidades": [
+                    "Definir la visión del producto",
+                    "Priorizar el backlog",
+                    "Colaborar con el equipo de desarrollo"
+                ],
+                "experiencia_recomendada": 5
+            }
+        }
+    ]
+}

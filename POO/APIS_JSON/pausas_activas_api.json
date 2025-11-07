@@ -1,0 +1,170 @@
+{
+    "listado_pausas_activas": [
+        {
+            "id": 1,
+            "titulo": "Estiramiento de Cuello",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Ejercicio para aliviar la tensión en el cuello.",
+                "instrucciones": [
+                    "Sentado o de pie, inclina la cabeza hacia un lado, acercando la oreja al hombro.",
+                    "Mantén la posición durante 15-30 segundos.",
+                    "Repite hacia el otro lado."
+                ],
+                "beneficios": [
+                    "Reduce la tensión muscular",
+                    "Mejora la movilidad del cuello"
+                ],
+                "materiales_necesarios": [
+                    "Ninguno"
+                ],
+                "recomendaciones": [
+                    "Realiza este ejercicio cada 2 horas.",
+                    "Evita movimientos bruscos."
+                ]
+            }
+        },
+        {
+            "id": 2,
+            "titulo": "Flexiones de Brazo en la Pared",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Ejercicio para fortalecer los brazos y mejorar la circulación.",
+                "instrucciones": [
+                    "Colócate frente a una pared y apoya las manos en ella.",
+                    "Flexiona los codos y acerca el cuerpo a la pared.",
+                    "Empuja de vuelta a la posición inicial."
+                ],
+                "beneficios": [
+                    "Fortalece los músculos de los brazos",
+                    "Aumenta la circulación sanguínea"
+                ],
+                "materiales_necesarios": [
+                    "Una pared"
+                ],
+                "recomendaciones": [
+                    "Haz este ejercicio de manera controlada.",
+                    "Mantén la espalda recta durante el ejercicio."
+                ]
+            }
+        },
+        {
+            "id": 3,
+            "titulo": "Elevación de Talones",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Ejercicio para fortalecer las pantorrillas y mejorar la circulación.",
+                "instrucciones": [
+                    "De pie, con los pies a la altura de los hombros.",
+                    "Eleva los talones, quedando de puntillas.",
+                    "Mantén la posición durante 2-3 segundos y baja."
+                ],
+                "beneficios": [
+                    "Fortalece los músculos de las piernas",
+                    "Mejora la circulación en las extremidades inferiores"
+                ],
+                "materiales_necesarios": [
+                    "Ninguno"
+                ],
+                "recomendaciones": [
+                    "Realiza este ejercicio varias veces al día.",
+                    "Si sientes molestias, detente."
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "titulo": "Rotaciones de Hombros",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Ejercicio para liberar tensión en los hombros.",
+                "instrucciones": [
+                    "De pie o sentado, levanta los hombros hacia las orejas.",
+                    "Rueda los hombros hacia atrás y luego hacia adelante.",
+                    "Repite 10 veces en cada dirección."
+                ],
+                "beneficios": [
+                    "Reduce la tensión muscular",
+                    "Mejora la movilidad del hombro"
+                ],
+                "materiales_necesarios": [
+                    "Ninguno"
+                ],
+                "recomendaciones": [
+                    "Haz este ejercicio lentamente.",
+                    "Respira profundamente durante el ejercicio."
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "titulo": "Caminata de 5 Minutos",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Caminata ligera para activar la circulación y despejar la mente.",
+                "instrucciones": [
+                    "Levántate y camina por la oficina o en un espacio abierto.",
+                    "Mantén un ritmo relajado y disfruta del movimiento."
+                ],
+                "beneficios": [
+                    "Activa la circulación sanguínea",
+                    "Reduce la fatiga mental"
+                ],
+                "materiales_necesarios": [
+                    "Zapatillas cómodas"
+                ],
+                "recomendaciones": [
+                    "Caminata en grupo si es posible para mayor motivación.",
+                    "Asegúrate de tener espacio suficiente para moverte."
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "titulo": "Torsiones de Cadera",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Ejercicio para mejorar la movilidad de la cadera y la espalda.",
+                "instrucciones": [
+                    "Sentado en una silla, gira el torso hacia un lado.",
+                    "Mantén la posición durante 15-30 segundos y repite hacia el otro lado."
+                ],
+                "beneficios": [
+                    "Aumenta la flexibilidad de la cadera",
+                    "Alivia la tensión en la espalda"
+                ],
+                "materiales_necesarios": [
+                    "Ninguno"
+                ],
+                "recomendaciones": [
+                    "Hazlo con movimientos suaves y controlados.",
+                    "No fuerces la torsión."
+                ]
+            }
+        },
+        {
+            "id": 7,
+            "titulo": "Respiración Profunda",
+            "detalles": {
+                "duracion": "5 minutos",
+                "descripcion": "Ejercicio para reducir el estrés y mejorar la concentración.",
+                "instrucciones": [
+                    "Siéntate cómodamente con la espalda recta.",
+                    "Inhala profundamente por la nariz durante 4 segundos.",
+                    "Sostén la respiración durante 4 segundos y exhala lentamente por la boca."
+                ],
+                "beneficios": [
+                    "Reduce la ansiedad",
+                    "Aumenta la concentración"
+                ],
+                "materiales_necesarios": [
+                    "Ninguno"
+                ],
+                "recomendaciones": [
+                    "Realiza este ejercicio en un lugar tranquilo.",
+                    "Cierra los ojos si te ayuda a concentrarte."
+                ]
+            }
+        }
+    ]
+}

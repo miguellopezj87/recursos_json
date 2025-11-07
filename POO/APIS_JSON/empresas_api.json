@@ -1,0 +1,116 @@
+{
+    "listado_empresas": [
+        {
+            "id": 1,
+            "nombre": "Codelco",
+            "detalles": {
+                "sector": "Minería",
+                "direccion": {
+                    "calle": "Av. Libertador Bernardo O'Higgins",
+                    "numero": 1234,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 123 456"
+                },
+                "sitio_web": "https://www.codelco.com"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Banco de Chile",
+            "detalles": {
+                "sector": "Bancario",
+                "direccion": {
+                    "calle": "Av. Bernardo O'Higgins",
+                    "numero": 5678,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 234 567"
+                },
+                "sitio_web": "https://www.bancochile.cl"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Falabella",
+            "detalles": {
+                "sector": "Retail",
+                "direccion": {
+                    "calle": "Av. Santa María",
+                    "numero": 910,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 345 678"
+                },
+                "sitio_web": "https://www.falabella.com"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "LATAM Airlines",
+            "detalles": {
+                "sector": "Aéreo",
+                "direccion": {
+                    "calle": "Av. La Concordia",
+                    "numero": 1357,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 456 789"
+                },
+                "sitio_web": "https://www.latam.com"
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Enel Chile",
+            "detalles": {
+                "sector": "Energía",
+                "direccion": {
+                    "calle": "Av. Vitacura",
+                    "numero": 2468,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 567 890"
+                },
+                "sitio_web": "https://www.enel.cl"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Cencosud",
+            "detalles": {
+                "sector": "Retail",
+                "direccion": {
+                    "calle": "Av. Los Libertadores",
+                    "numero": 3210,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 678 901"
+                },
+                "sitio_web": "https://www.cencosud.cl"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Antofagasta Minerals",
+            "detalles": {
+                "sector": "Minería",
+                "direccion": {
+                    "calle": "Av. Santa María",
+                    "numero": 6543,
+                    "ciudad": "Santiago"
+                },
+                "telefono": {
+                    "atencion_cliente": "800 789 012"
+                },
+                "sitio_web": "https://www.aminerals.cl"
+            }
+        }
+    ]
+}

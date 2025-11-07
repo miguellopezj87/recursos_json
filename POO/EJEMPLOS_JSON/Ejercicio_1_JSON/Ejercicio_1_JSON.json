@@ -1,0 +1,16 @@
+{
+    "figuras": [
+        {
+            "id": 1,
+            "nombre": "ORANGE RICKY"
+        },
+        {
+            "id": 2,
+            "nombre": "BLUE RICKY"
+        },
+        {
+            "id": 3,
+            "nombre": "CLEVELAND Z"
+        }
+    ]
+}

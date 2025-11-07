@@ -1,0 +1,116 @@
+{
+    "listado_becas": [
+        {
+            "id": 1,
+            "nombre": "Beca de Especialización en Gestión Empresarial",
+            "detalles": {
+                "pais": "España",
+                "universidad": "Universidad de Barcelona",
+                "duracion": "1 año",
+                "descripcion": "Programa de formación avanzada en gestión empresarial.",
+                "requisitos": [
+                    "Título universitario",
+                    "3 años de experiencia laboral",
+                    "Dominio del idioma español"
+                ],
+                "cobertura": "Matricula y manutención"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "Beca en Marketing Digital",
+            "detalles": {
+                "pais": "Reino Unido",
+                "universidad": "University of London",
+                "duracion": "6 meses",
+                "descripcion": "Especialización en estrategias de marketing digital.",
+                "requisitos": [
+                    "Título en Marketing o Comunicación",
+                    "Experiencia previa en el área",
+                    "Dominio del idioma inglés"
+                ],
+                "cobertura": "Matricula y alojamiento"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "Beca de MBA Internacional",
+            "detalles": {
+                "pais": "Estados Unidos",
+                "universidad": "Harvard University",
+                "duracion": "2 años",
+                "descripcion": "Programa de MBA en una de las mejores universidades del mundo.",
+                "requisitos": [
+                    "Título universitario",
+                    "5 años de experiencia laboral",
+                    "Dominio del idioma inglés"
+                ],
+                "cobertura": "Matricula, alojamiento y manutención"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "Beca en Tecnologías de la Información",
+            "detalles": {
+                "pais": "Alemania",
+                "universidad": "Technische Universität München",
+                "duracion": "1 año",
+                "descripcion": "Especialización en IT y desarrollo de software.",
+                "requisitos": [
+                    "Título en Informática o Ingeniería",
+                    "3 años de experiencia laboral",
+                    "Dominio del idioma inglés"
+                ],
+                "cobertura": "Matricula y costos de vida"
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "Beca en Finanzas Internacionales",
+            "detalles": {
+                "pais": "Suiza",
+                "universidad": "University of Zurich",
+                "duracion": "1 año",
+                "descripcion": "Especialización en finanzas con enfoque internacional.",
+                "requisitos": [
+                    "Título en Finanzas o Economía",
+                    "3 años de experiencia en el área",
+                    "Dominio del idioma inglés"
+                ],
+                "cobertura": "Matricula y manutención"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "Beca en Liderazgo Global",
+            "detalles": {
+                "pais": "Australia",
+                "universidad": "University of Sydney",
+                "duracion": "6 meses",
+                "descripcion": "Programa para desarrollar habilidades de liderazgo en un contexto global.",
+                "requisitos": [
+                    "Título universitario",
+                    "3 años de experiencia laboral",
+                    "Dominio del idioma inglés"
+                ],
+                "cobertura": "Matricula y alojamiento"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "Beca en Innovación y Emprendimiento",
+            "detalles": {
+                "pais": "Canadá",
+                "universidad": "University of Toronto",
+                "duracion": "1 año",
+                "descripcion": "Especialización en innovación y desarrollo de startups.",
+                "requisitos": [
+                    "Título en Administración o afines",
+                    "Experiencia en proyectos de emprendimiento",
+                    "Dominio del idioma inglés"
+                ],
+                "cobertura": "Matricula y costos de vida"
+            }
+        }
+    ]
+}

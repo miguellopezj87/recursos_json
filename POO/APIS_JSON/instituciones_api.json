@@ -1,0 +1,156 @@
+{
+    "listado_instituciones": [
+        {
+            "id": 1,
+            "titulo": "Universidad de Santiago de Chile",
+            "detalles": {
+                "tipo": "Universidad",
+                "ubicacion": "Santiago",
+                "programas_ofrecidos": [
+                    "Administración de Empresas",
+                    "Marketing",
+                    "Comercio Internacional"
+                ],
+                "descripcion": "Una de las universidades más importantes del país, ofrece una sólida formación en áreas comerciales.",
+                "contacto": {
+                    "telefono": "+56 2 1234 5678",
+                    "correo": "info@usach.cl",
+                    "pagina_web": "www.usach.cl"
+                }
+            }
+        },
+        {
+            "id": 2,
+            "titulo": "Centro de Formación Técnica INACAP",
+            "detalles": {
+                "tipo": "Centro de Formación Técnica",
+                "ubicacion": "Santiago",
+                "programas_ofrecidos": [
+                    "Técnico en Ventas",
+                    "Técnico en Marketing",
+                    "Técnico en Logística"
+                ],
+                "descripcion": "Institución enfocada en la formación técnica de alta calidad en el ámbito comercial.",
+                "contacto": {
+                    "telefono": "+56 2 1234 8901",
+                    "correo": "info@inacap.cl",
+                    "pagina_web": "www.inacap.cl"
+                }
+            }
+        },
+        {
+            "id": 3,
+            "titulo": "Universidad Católica de Chile",
+            "detalles": {
+                "tipo": "Universidad",
+                "ubicacion": "Santiago",
+                "programas_ofrecidos": [
+                    "Ingeniería Comercial",
+                    "Marketing Digital",
+                    "Administración Pública"
+                ],
+                "descripcion": "Reconocida por su excelencia académica y programas innovadores en el ámbito comercial.",
+                "contacto": {
+                    "telefono": "+56 2 8765 4321",
+                    "correo": "admisiones@uc.cl",
+                    "pagina_web": "www.uc.cl"
+                }
+            }
+        },
+        {
+            "id": 4,
+            "titulo": "Instituto Profesional AIEP",
+            "detalles": {
+                "tipo": "Instituto Profesional",
+                "ubicacion": "Santiago",
+                "programas_ofrecidos": [
+                    "Ingeniería en Administración de Empresas",
+                    "Gestión de Ventas",
+                    "Marketing"
+                ],
+                "descripcion": "Instituto que ofrece formación profesional enfocada en la práctica y el mercado laboral.",
+                "contacto": {
+                    "telefono": "+56 2 5432 1098",
+                    "correo": "info@aiep.cl",
+                    "pagina_web": "www.aiep.cl"
+                }
+            }
+        },
+        {
+            "id": 5,
+            "titulo": "Universidad de Chile",
+            "detalles": {
+                "tipo": "Universidad",
+                "ubicacion": "Santiago",
+                "programas_ofrecidos": [
+                    "Administración de Empresas",
+                    "Economía",
+                    "Gestión de Recursos Humanos"
+                ],
+                "descripcion": "Una de las universidades más antiguas del país, con un enfoque en la formación integral de profesionales.",
+                "contacto": {
+                    "telefono": "+56 2 1234 9101",
+                    "correo": "info@uchile.cl",
+                    "pagina_web": "www.uchile.cl"
+                }
+            }
+        },
+        {
+            "id": 6,
+            "titulo": "Universidad Adolfo Ibáñez",
+            "detalles": {
+                "tipo": "Universidad",
+                "ubicacion": "Viña del Mar",
+                "programas_ofrecidos": [
+                    "Ingeniería Comercial",
+                    "MBA",
+                    "Gestión de Marketing"
+                ],
+                "descripcion": "Conocida por su enfoque en el desarrollo de habilidades prácticas y de liderazgo.",
+                "contacto": {
+                    "telefono": "+56 32 1234 567",
+                    "correo": "info@uai.cl",
+                    "pagina_web": "www.uai.cl"
+                }
+            }
+        },
+        {
+            "id": 7,
+            "titulo": "Universidad Técnica Federico Santa María",
+            "detalles": {
+                "tipo": "Universidad",
+                "ubicacion": "Valparaíso",
+                "programas_ofrecidos": [
+                    "Ingeniería Comercial",
+                    "Ingeniería en Información y Control de Gestión",
+                    "Logística y Transporte"
+                ],
+                "descripcion": "Famosa por su enfoque técnico y científico en la formación de profesionales.",
+                "contacto": {
+                    "telefono": "+56 32 1234 567",
+                    "correo": "admision@utfsm.cl",
+                    "pagina_web": "www.utfsm.cl"
+                }
+            }
+        },
+        {
+            "id": 8,
+            "titulo": "Instituto Profesional Duoc UC",
+            "detalles": {
+                "tipo": "Instituto Profesional",
+                "ubicacion": "Santiago",
+                "programas_ofrecidos": [
+                    "Técnico en Marketing",
+                    "Técnico en Ventas",
+                    "Gestión Empresarial"
+                ],
+                "descripcion": "Instituto con un enfoque práctico y orientado al empleo en diversas áreas comerciales.",
+                "contacto": {
+                    "telefono": "+56 2 9876 5432",
+                    "correo": "info@duoc.cl",
+                    "pagina_web": "www.duoc.cl"
+                }
+            }
+        }
+    ]
+}

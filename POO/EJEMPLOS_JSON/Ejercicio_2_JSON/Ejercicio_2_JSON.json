@@ -1,0 +1,20 @@
+{
+    "alimentos": [
+        {
+            "id": 1,
+            "marca": "PEDIGREE",
+            "clasificacion": "SENIOR",
+            "kilos": 3,
+            "tipo": "PERRO",
+            "precio": 7000
+        },
+        {
+            "id": 2,
+            "marca": "WHISKAS",
+            "clasificacion": "ADULTO",
+            "kilos": 8,
+            "tipo": "GATO",
+            "precio": 16000
+        }
+    ]
+}

@@ -1,0 +1,137 @@
+{
+    "vacaciones": [
+        {
+            "id_vacacion": 1,
+            "nombre_destino": "Isla de Pascua",
+            "detalles": {
+                "tipo": "Turismo Cultural",
+                "agencia": {
+                    "avenida": "Av. Libertador Bernardo O'Higgins",
+                    "numero_oficina": 1234,
+                    "ciudad": "Santiago",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 111 2222",
+                    "asistencia": "800 111 333"
+                }
+            }
+        },
+        {
+            "id_vacacion": 2,
+            "nombre_destino": "Torres del Paine",
+            "detalles": {
+                "tipo": "Turismo de Naturaleza",
+                "agencia": {
+                    "avenida": "Av. Patagonia",
+                    "numero_oficina": 5678,
+                    "ciudad": "Punta Arenas",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 222 3333",
+                    "asistencia": "800 222 444"
+                }
+            }
+        },
+        {
+            "id_vacacion": 3,
+            "nombre_destino": "San Pedro de Atacama",
+            "detalles": {
+                "tipo": "Turismo Aventura",
+                "agencia": {
+                    "avenida": "Av. Desierto",
+                    "numero_oficina": 910,
+                    "ciudad": "Calama",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 333 4444",
+                    "asistencia": "800 333 555"
+                }
+            }
+        },
+        {
+            "id_vacacion": 4,
+            "nombre_destino": "Viña del Mar",
+            "detalles": {
+                "tipo": "Turismo de Playa",
+                "agencia": {
+                    "avenida": "Av. Libertad",
+                    "numero_oficina": 1357,
+                    "ciudad": "Viña del Mar",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 444 5555",
+                    "asistencia": "800 444 666"
+                }
+            }
+        },
+        {
+            "id_vacacion": 5,
+            "nombre_destino": "Pucón",
+            "detalles": {
+                "tipo": "Turismo de Aventura",
+                "agencia": {
+                    "avenida": "Av. Andes",
+                    "numero_oficina": 2468,
+                    "ciudad": "Pucón",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 555 6666",
+                    "asistencia": "800 555 777"
+                }
+            }
+        },
+        {
+            "id_vacacion": 6,
+            "nombre_destino": "Valdivia",
+            "detalles": {
+                "tipo": "Turismo Histórico",
+                "agencia": {
+                    "avenida": "Av. Río Calle Calle",
+                    "numero_oficina": 3210,
+                    "ciudad": "Valdivia",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 666 7777",
+                    "asistencia": "800 666 888"
+                }
+            }
+        },
+        {
+            "id_vacacion": 7,
+            "nombre_destino": "Chiloé",
+            "detalles": {
+                "tipo": "Turismo Cultural",
+                "agencia": {
+                    "avenida": "Av. Ancud",
+                    "numero_oficina": 6543,
+                    "ciudad": "Castro",
+                    "pais": {
+                        "nombre_pais": "Chile"
+                    }
+                },
+                "contactos": {
+                    "reservas": "600 777 8888",
+                    "asistencia": "800 777 999"
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,186 @@
+{
+    "listado_hostings": [
+        {
+            "id": 1,
+            "nombre": "Bluehost",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Proveedor de hosting confiable con opciones escalables.",
+                "ventajas": [
+                    "Instalación fácil de WordPress",
+                    "Soporte 24/7",
+                    "Dominio gratuito el primer año"
+                ],
+                "planes": [
+                    {
+                        "plan": "Básico",
+                        "precio": 2.95,
+                        "espacio": "50 GB"
+                    },
+                    {
+                        "plan": "Plus",
+                        "precio": 5.45,
+                        "espacio": "Espacio ilimitado"
+                    }
+                ],
+                "url": "https://www.bluehost.com"
+            }
+        },
+        {
+            "id": 2,
+            "nombre": "SiteGround",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Conocido por su excelente soporte y velocidad.",
+                "ventajas": [
+                    "Copias de seguridad diarias",
+                    "Certificado SSL gratuito",
+                    "Alta velocidad de carga"
+                ],
+                "planes": [
+                    {
+                        "plan": "StartUp",
+                        "precio": 3.99,
+                        "espacio": "10 GB"
+                    },
+                    {
+                        "plan": "GrowBig",
+                        "precio": 6.69,
+                        "espacio": "20 GB"
+                    }
+                ],
+                "url": "https://www.siteground.com"
+            }
+        },
+        {
+            "id": 3,
+            "nombre": "HostGator",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Proveedor popular con una buena relación calidad-precio.",
+                "ventajas": [
+                    "Garantía de devolución de dinero de 45 días",
+                    "Espacio de almacenamiento ilimitado",
+                    "Fácil instalación de aplicaciones"
+                ],
+                "planes": [
+                    {
+                        "plan": "Hatchling",
+                        "precio": 2.75,
+                        "espacio": "Espacio ilimitado"
+                    },
+                    {
+                        "plan": "Baby",
+                        "precio": 3.95,
+                        "espacio": "Espacio ilimitado"
+                    }
+                ],
+                "url": "https://www.hostgator.com"
+            }
+        },
+        {
+            "id": 4,
+            "nombre": "A2 Hosting",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Conocido por su velocidad y rendimiento.",
+                "ventajas": [
+                    "Hosting turbo disponible",
+                    "Soporte al cliente 24/7",
+                    "Garantía de devolución de dinero en cualquier momento"
+                ],
+                "planes": [
+                    {
+                        "plan": "Startup",
+                        "precio": 2.99,
+                        "espacio": "5 GB"
+                    },
+                    {
+                        "plan": "Drive",
+                        "precio": 4.99,
+                        "espacio": "15 GB"
+                    }
+                ],
+                "url": "https://www.a2hosting.com"
+            }
+        },
+        {
+            "id": 5,
+            "nombre": "DreamHost",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Hosting fiable con un enfoque en la privacidad.",
+                "ventajas": [
+                    "Dominio gratuito durante el primer año",
+                    "Garantía de devolución de 97 días",
+                    "Copias de seguridad automáticas"
+                ],
+                "planes": [
+                    {
+                        "plan": "Shared Starter",
+                        "precio": 2.59,
+                        "espacio": "50 GB"
+                    },
+                    {
+                        "plan": "Shared Unlimited",
+                        "precio": 3.95,
+                        "espacio": "Espacio ilimitado"
+                    }
+                ],
+                "url": "https://www.dreamhost.com"
+            }
+        },
+        {
+            "id": 6,
+            "nombre": "InMotion Hosting",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Ofrece un buen soporte y rendimiento para empresas.",
+                "ventajas": [
+                    "Migración gratuita de sitio",
+                    "Soporte 24/7",
+                    "Copias de seguridad automáticas"
+                ],
+                "planes": [
+                    {
+                        "plan": "Launch",
+                        "precio": 2.49,
+                        "espacio": "10 GB"
+                    },
+                    {
+                        "plan": "Power",
+                        "precio": 4.99,
+                        "espacio": "50 GB"
+                    }
+                ],
+                "url": "https://www.inmotionhosting.com"
+            }
+        },
+        {
+            "id": 7,
+            "nombre": "GreenGeeks",
+            "detalles": {
+                "tipo": "Hosting compartido",
+                "descripcion": "Hosting ecológico que utiliza energía renovable.",
+                "ventajas": [
+                    "Dominio gratuito el primer año",
+                    "Soporte 24/7",
+                    "Rápido y seguro"
+                ],
+                "planes": [
+                    {
+                        "plan": "Lite",
+                        "precio": 2.95,
+                        "espacio": "50 GB"
+                    },
+                    {
+                        "plan": "Pro",
+                        "precio": 5.95,
+                        "espacio": "Espacio ilimitado"
+                    }
+                ],
+                "url": "https://www.greengeeks.com"
+            }
+        }
+    ]
+}

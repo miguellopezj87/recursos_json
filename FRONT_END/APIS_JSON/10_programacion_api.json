@@ -1,0 +1,137 @@
+{
+  "lenguajes_programacion": [
+    {
+      "id_lenguaje": 1,
+      "nombre_lenguaje": "JavaScript",
+      "detalles": {
+        "paradigma": "Multiparadigma",
+        "organizacion": {
+          "avenida": "Av. Silicon Valley",
+          "numero_oficina": 1234,
+          "ciudad": "San Francisco",
+          "pais": {
+            "nombre_pais": "Estados Unidos"
+          }
+        },
+        "contactos": {
+          "soporte": "600 111 2222",
+          "comunidad": "800 111 333"
+        }
+      }
+    },
+    {
+      "id_lenguaje": 2,
+      "nombre_lenguaje": "Python",
+      "detalles": {
+        "paradigma": "Multiparadigma",
+        "organizacion": {
+          "avenida": "Av. Monty Python",
+          "numero_oficina": 5678,
+          "ciudad": "Amsterdam",
+          "pais": {
+            "nombre_pais": "Países Bajos"
+          }
+        },
+        "contactos": {
+          "soporte": "600 222 3333",
+          "comunidad": "800 222 444"
+        }
+      }
+    },
+    {
+      "id_lenguaje": 3,
+      "nombre_lenguaje": "Java",
+      "detalles": {
+        "paradigma": "Orientado a Objetos",
+        "organizacion": {
+          "avenida": "Av. Oracle",
+          "numero_oficina": 910,
+          "ciudad": "Bangalore",
+          "pais": {
+            "nombre_pais": "India"
+          }
+        },
+        "contactos": {
+          "soporte": "600 333 4444",
+          "comunidad": "800 333 555"
+        }
+      }
+    },
+    {
+      "id_lenguaje": 4,
+      "nombre_lenguaje": "C#",
+      "detalles": {
+        "paradigma": "Orientado a Objetos",
+        "organizacion": {
+          "avenida": "Av. Microsoft",
+          "numero_oficina": 1357,
+          "ciudad": "Redmond",
+          "pais": {
+            "nombre_pais": "Estados Unidos"
+          }
+        },
+        "contactos": {
+          "soporte": "600 444 5555",
+          "comunidad": "800 444 666"
+        }
+      }
+    },
+    {
+      "id_lenguaje": 5,
+      "nombre_lenguaje": "PHP",
+      "detalles": {
+        "paradigma": "Multiparadigma",
+        "organizacion": {
+          "avenida": "Av. Lerdorf",
+          "numero_oficina": 2468,
+          "ciudad": "Copenhagen",
+          "pais": {
+            "nombre_pais": "Dinamarca"
+          }
+        },
+        "contactos": {
+          "soporte": "600 555 6666",
+          "comunidad": "800 555 777"
+        }
+      }
+    },
+    {
+      "id_lenguaje": 6,
+      "nombre_lenguaje": "Ruby",
+      "detalles": {
+        "paradigma": "Orientado a Objetos",
+        "organizacion": {
+          "avenida": "Av. Rails",
+          "numero_oficina": 3210,
+          "ciudad": "Tokyo",
+          "pais": {
+            "nombre_pais": "Japón"
+          }
+        },
+        "contactos": {
+          "soporte": "600 666 7777",
+          "comunidad": "800 666 888"
+        }
+      }
+    },
+    {
+      "id_lenguaje": 7,
+      "nombre_lenguaje": "Go",
+      "detalles": {
+        "paradigma": "Concurrente",
+        "organizacion": {
+          "avenida": "Av. Googleplex",
+          "numero_oficina": 6543,
+          "ciudad": "Zurich",
+          "pais": {
+            "nombre_pais": "Suiza"
+          }
+        },
+        "contactos": {
+          "soporte": "600 777 8888",
+          "comunidad": "800 777 999"
+        }
+      }
+    }
+  ]
+}
